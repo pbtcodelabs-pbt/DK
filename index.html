@@ -4,7 +4,7 @@
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>AIO POS</title>
+<title>Dukandar</title>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -13,7 +13,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="AIO POS">
+  <meta name="apple-mobile-web-app-title" content="Dukandar">
 <!-- ---------- Google Fonts (7 پیارے انگلش فونٹس — صرف ہلکے وزن، ایپ کو بھاری نہیں کرتے) ---------- -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -124,7 +124,7 @@
   #tidStatusLabel{font-size:12.5px; color:var(--muted); text-align:center; min-height:16px;}
   .touchIdDivider{display:flex; align-items:center; gap:10px; margin:2px 0 10px; color:var(--muted); font-size:11.5px;}
   .touchIdDivider::before, .touchIdDivider::after{content:''; flex:1; height:1px; background:#e2e8f0;}
-  /* --- 🧪 Test Build لیبل — "AIO POS" کی جگہ، اسی بڑے سائز میں، خوبصورت رنگین چمک (صرف aiotestXX.html فائلوں میں نظر آتا ہے)
+  /* --- 🧪 Test Build لیبل — "Dukandar" کی جگہ، اسی بڑے سائز میں، خوبصورت رنگین چمک (صرف aiotestXX.html فائلوں میں نظر آتا ہے)
        پہلے صرف ایک زرد رنگ کی روشنی/مدھم ہوتی تھی جو آنکھوں کو تھکا رہی تھی — اب اس کی جگہ نرم، مسلسل بہتا ہوا رنگین Shimmer ہے --- */
   .testBuildGlow{
     font-weight:900 !important;
@@ -235,7 +235,7 @@
   }
   .hbcSettingsGearBtn:active{ transform:scale(.92); }
   /* ===================== AIO1210MO021: ہوم کا اوپری حصہ کمپیکٹ — آئیکنز کے لیے زیادہ جگہ =====================
-     بزنس کا نام اب اوپر والی پٹی میں (AIO POS کی جگہ)، کارڈ ایک ہی قطار میں چھوٹا */
+     بزنس کا نام اب اوپر والی پٹی میں (Dukandar کی جگہ)، کارڈ ایک ہی قطار میں چھوٹا */
   /* AIO1310TU044: اوپر ایپ کا نام */
   .topBrandStack{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; justify-content:center; line-height:1.1;}
   .topBrandStack .mobileBrand{flex:none !important;}
@@ -2154,7 +2154,7 @@ span.drPaidTag{margin:0 4px 0 0; font-size:11px;}
   .fieldRow input{flex:1;}
 
   /* ---------- 📷 Scan Photos & Import — چیک/درست فہرست اب Excel/CSV جیسی صاف سادہ ٹیبل کی شکل میں،
-       اوپر سے نیچے ہر پراڈکٹ ایک لائن، ہر کالم AIO POS کی اپنی CSV فیلڈ کے مطابق، اور ہر خانہ
+       اوپر سے نیچے ہر پراڈکٹ ایک لائن، ہر کالم Dukandar کی اپنی CSV فیلڈ کے مطابق، اور ہر خانہ
        براہ راست ایڈٹ کے قابل — سائیڈ وے سکرول سے باقی کالمز بھی نظر آ جائیں ---------- */
   .modalBox.scanImportWide{width:96vw; max-width:900px;}
   .scanReviewTableWrap{max-height:48vh; overflow:auto; border:1.5px solid #e2e8f0; border-radius:10px; background:#fff;}
@@ -3748,9 +3748,9 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
 <div id="loginScreen">
   <div class="loginBox">
     <div class="loginLogoBadge">🧾</div>
-    <h2 id="loginHeading" style="cursor:default; user-select:none;">AIO POS Login</h2>
+    <h2 id="loginHeading" style="cursor:default; user-select:none;">Dukandar Login</h2>
     <!-- ---------- 🧪 لاگ ان پیج پر بھی ورژن دکھائیں — بغیر لاگ ان کیے تصدیق ہو سکے کہ لیٹسٹ فائل لائیو ہے (Home page والے بیج جیسا ہی نمبر، اپڈیٹ کرتے وقت دونوں جگہ بدلیں) ---------- -->
-    <div id="loginVersionBadge" onclick="devConsoleBadgeTap()" style="cursor:default; user-select:none; -webkit-tap-highlight-color:transparent; font-size:10px; color:var(--muted,#64748b); font-weight:700; letter-spacing:.3px; margin-top:-4px; margin-bottom:6px; opacity:.75;">AIO#303</div>
+    <div id="loginVersionBadge" onclick="devConsoleBadgeTap()" style="cursor:default; user-select:none; -webkit-tap-highlight-color:transparent; font-size:10px; color:var(--muted,#64748b); font-weight:700; letter-spacing:.3px; margin-top:-4px; margin-bottom:6px; opacity:.75;">DK#001</div>
 
     <!-- ---------- ہمیشہ نظر آنے والی سبسکرپشن حیثیت — مختصر ایک لائن، Trial/Subscribed دونوں یہاں ---------- -->
     <div id="loginSubStatus" class="trialEndedBadge" style="display:none;"></div>
@@ -3821,7 +3821,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
     </div>
 
     <button onclick="shareAppLink()" style="background:#dcfce7; color:var(--success); margin-top:10px; display:flex; align-items:center; justify-content:center;"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" style="flex:0 0 auto; vertical-align:-3px; margin-right:5px;"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>Share This App</button>
-    <button type="button" onclick="openAioTour()" style="background:linear-gradient(135deg,#0e7a2c,#064e1b); color:#fff; margin-top:10px; font-weight:800;">🧭 Take a Tour — what AIO POS can do</button>
+    <button type="button" onclick="openAioTour()" style="background:linear-gradient(135deg,#0e7a2c,#064e1b); color:#fff; margin-top:10px; font-weight:800;">🧭 Take a Tour — what Dukandar can do</button>
     <button type="button" onclick="openIntroVideo(null)" style="background:linear-gradient(135deg,#16a34a,#0e7a2c); color:#fff; margin-top:8px; font-weight:800;">🎬 57-second video — Urdu / English</button>
 
     <div class="loginHint loginForgotHint"><a href="javascript:void(0)" onclick="openPinRecoveryModal()" style="color:var(--primary); font-weight:700; text-decoration:none;">Forgot your PIN? Recover it here.</a></div>
@@ -3961,21 +3961,21 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
     <!-- AIO2811SA250 (#456): ایپ کا اصل آئیکن (icon-192.png، جیسا ہے ویسا) -->
     <span class="shopTbLogo" id="shopTbLogo" onclick="triggerBusinessLogoUpload()" title="Shop logo"><img id="shopTbLogoImg" alt="" style="display:none;"><span class="shopTbLogoPh" id="shopTbLogoPh">🏪</span><button type="button" class="shopTbLogoEdit admin-only" onclick="event.stopPropagation(); triggerBusinessLogoUpload()" title="Edit shop logo" aria-label="Edit shop logo">✏️</button></span>
     <span class="aioTbDivider"></span>
-    <!-- AIO1310TU044: ایپ کا نام (AIO POS / AIO POS DIRECT) دکان کے نام کے اوپر چھوٹا سا — پتا رہے کون سی ایپ کھلی ہے -->
+    <!-- AIO1310TU044: ایپ کا نام (Dukandar / Dukandar DIRECT) دکان کے نام کے اوپر چھوٹا سا — پتا رہے کون سی ایپ کھلی ہے -->
     <div class="topBrandStack">
-      <span class="appNameTag">AIO POS</span>
-      <!-- AIO2811SA262: ورژن نمبر اب "AIO POS" نام کے بالکل نیچے -->
-      <span id="topVersionBadge" class="topVerUnderName" onclick="devConsoleBadgeTap()" style="font-size:9px; color:rgba(255,255,255,.85); font-weight:700; letter-spacing:.3px; cursor:default; user-select:none; -webkit-tap-highlight-color:transparent;">AIO#303</span>
-      <span id="mobileBrandText" class="mobileBrand" style="display:inline;">🧾 AIO POS</span>
+      <span class="appNameTag">Dukandar</span>
+      <!-- AIO2811SA262: ورژن نمبر اب "Dukandar" نام کے بالکل نیچے -->
+      <span id="topVersionBadge" class="topVerUnderName" onclick="devConsoleBadgeTap()" style="font-size:9px; color:rgba(255,255,255,.85); font-weight:700; letter-spacing:.3px; cursor:default; user-select:none; -webkit-tap-highlight-color:transparent;">DK#001</span>
+      <span id="mobileBrandText" class="mobileBrand" style="display:inline;">🧾 Dukandar</span>
       <span class="aioTagline">Smart Business... Smart Solution...</span>
     </div>
     <svg class="aioShop" viewBox="0 0 120 84" width="86" height="60" aria-hidden="true"><ellipse cx="60" cy="80" rx="52" ry="3.5" fill="rgba(0,0,0,.18)"/><rect x="22" y="34" width="76" height="44" rx="2" fill="#f4efe2"/><rect x="30" y="44" width="22" height="20" rx="2" fill="#7cc4ea" stroke="#5a7d92" stroke-width="1.5"/><rect x="68" y="44" width="22" height="20" rx="2" fill="#7cc4ea" stroke="#5a7d92" stroke-width="1.5"/><rect x="53" y="46" width="14" height="32" rx="1.5" fill="#2b5f86" stroke="#1d4160" stroke-width="1.5"/><path d="M14 36 22 14h76l8 22z" fill="#fff"/><path d="M22 14h12l-3 22H14zM46 14h12l-1 22H40zM70 14h12l2 22H69zM94 14h4l8 22H96z" fill="#d9262c"/><rect x="12" y="34" width="96" height="5" rx="2" fill="#7a5a3a"/><circle cx="14" cy="62" r="9" fill="#2f8f3a"/><circle cx="106" cy="62" r="9" fill="#2f8f3a"/><rect x="12" y="68" width="4" height="10" fill="#6b4b2b"/><rect x="104" y="68" width="4" height="10" fill="#6b4b2b"/></svg>
-    <!-- ---------- 🧪 صرف ٹیسٹ فائل میں: یہ لیبل "AIO POS" کی بالکل اسی جگہ، اسی بڑے سائز میں کھڑا ہو کر اسے ڈھانپ لیتا ہے —
+    <!-- ---------- 🧪 صرف ٹیسٹ فائل میں: یہ لیبل "Dukandar" کی بالکل اسی جگہ، اسی بڑے سائز میں کھڑا ہو کر اسے ڈھانپ لیتا ہے —
          آئیکن کے بغیر، مسلسل چمکتا ہوا۔ دائیں طرف والا اصل ماسٹر ورژن اس سے بالکل بے اثر رہتا ہے۔
          (پہلے یہاں ایک ٹائم اسٹیمپ بیج بھی تھا، مگر ٹائم زون/گھڑی کے فرق سے کبھی الجھن پیدا کرتا تھا —
          اسے ہٹا دیا گیا؛ اب صرف دائیں طرف کا ورژن نمبر ہی تازگی کی تصدیق کے لیے کافی ہے) ---------- -->
     <div style="display:flex; flex-direction:column; align-items:flex-start; gap:1px;">
-      <span id="testBuildLabel" class="mobileBrand testBuildGlow" style="display:none; font-size:22px; letter-spacing:.5px;">AIO POS</span>
+      <span id="testBuildLabel" class="mobileBrand testBuildGlow" style="display:none; font-size:22px; letter-spacing:.5px;">Dukandar</span>
     </div>
     <div style="display:flex; flex-direction:column; align-items:center; gap:2px; flex:0 0 auto; margin-left:auto;">
       <span id="connStatusBadge" class="online">Online</span>
@@ -4031,7 +4031,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
     <!-- ---------- 🎨 AIO1210MO019: رنگین، نمبر والا مینیو — renderSidebarNav() بھرتا ہے ---------- -->
     <div class="sbHead">
       <div class="sbHeadTop">
-        <div class="sbBrand">🧾 AIO POS</div>
+        <div class="sbBrand">🧾 Dukandar</div>
         <div style="display:flex; gap:6px;">
           <button type="button" class="sbStyleBtn" onclick="toggleNavStylePanel()" title="Text colour & font" aria-label="Style">🎨</button>
           <button type="button" class="sbClose" onclick="closeSidebar()" aria-label="Close menu">✖</button>
@@ -4106,7 +4106,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
             <span id="hbcLogoPlaceholder">🏪</span>
           </div>
           <div class="hbcInfo" onclick="triggerBusinessLogoUpload()">
-            <div class="hbcBusinessName" id="hbcBusinessName">AIO POS</div>
+            <div class="hbcBusinessName" id="hbcBusinessName">Dukandar</div>
             <div class="hbcOwnerName" id="hbcOwnerName"></div>
             <div class="hbcPhone" id="hbcPhone"></div>
           </div>
@@ -6222,7 +6222,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
           <canvas id="invoiceCanvas"></canvas>
         </div>
         <div class="bhBar" id="bhBar"></div>
-        <!-- AIO#303 (ہیلپ ڈیسک #580): بل اسکرین پر Back نیچے، باقی اسکرینوں کی نچلی سبز پٹی جیسا — Back اور Home -->
+        <!-- DK#001 (ہیلپ ڈیسک #580): بل اسکرین پر Back نیچے، باقی اسکرینوں کی نچلی سبز پٹی جیسا — Back اور Home -->
         <div class="bhNav" id="bhNav">
           <button type="button" class="bhNavBtn" onclick="closeInvoicePreview()" title="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Back</span></button>
           <button type="button" class="bhNavBtn bhNavHome" onclick="bhGoHome()" title="Go to Home"><svg viewBox="0 0 24 24" width="25" height="25" fill="currentColor" aria-hidden="true"><path d="M12 3 2.5 11.5H5V20h5v-5.5h4V20h5v-8.5h2.5z"/></svg><span>Home</span></button>
@@ -6776,7 +6776,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
             <div class="settingsHint" style="margin-top:0;">Temporary: set the maximum number of Salesmen here manually. Leave empty = unlimited.</div>
             <input type="number" id="staffLimitInput" placeholder="e.g. 2 (leave empty = unlimited)" min="0" style="width:100%; padding:9px; margin-bottom:8px; border:1px solid #dbe1ea; border-radius:8px; font-size:13px;" oninput="saveAdminControl()">
             <div class="settingsSubLabel">Share Message</div>
-            <textarea id="appShareMessageInput" placeholder="e.g. Try our AIO POS App — it's fast, reliable and free to try!" rows="2" style="width:100%; padding:9px; margin-bottom:8px; border:1px solid #dbe1ea; border-radius:8px; font-size:13px; font-family:inherit; resize:vertical;" oninput="saveAdminControl()"></textarea>
+            <textarea id="appShareMessageInput" placeholder="e.g. Try our Dukandar App — it's fast, reliable and free to try!" rows="2" style="width:100%; padding:9px; margin-bottom:8px; border:1px solid #dbe1ea; border-radius:8px; font-size:13px; font-family:inherit; resize:vertical;" oninput="saveAdminControl()"></textarea>
             <div class="settingsHint" style="margin-top:0;">PIN unlocks here too — change it via Home → Users → ✏️ Set Custom PIN.</div>
 
             <div class="settingsSubLabel" style="margin-top:14px; padding-top:10px; border-top:1px solid #eef2f7;">🔑 PIN Recovery Setup</div>
@@ -6867,7 +6867,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
         </div>
         <label style="display:none; align-items:center; gap:10px; padding:8px 0;">
           <input type="checkbox" id="printShowBrandingChk" onchange="updatePrintToggle('printShowBranding', this.checked)" style="width:18px; height:18px; margin:0;">
-          <span style="font-size:13px;">Show small "Powered by AIO POS" line in footer</span>
+          <span style="font-size:13px;">Show small "Powered by Dukandar" line in footer</span>
         </label>
       </div>
 
@@ -6938,7 +6938,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
       <!-- --- 🔒 Privacy Policy — Play Store کے لیے لازمی: ایپ کے اندر سے بھی قابلِ رسائی ہونا چاہیے، صرف Play Console لسٹنگ میں کافی نہیں --- -->
       <div class="settingsCard">
         <h3>🔒 Privacy Policy</h3>
-        <div class="settingsHint">See how AIO POS handles your data.</div>
+        <div class="settingsHint">See how Dukandar handles your data.</div>
         <button class="testPrintBtn" style="margin-top:10px;" onclick="window.open('./privacy.html','_blank')">🔒 View Privacy Policy</button>
       </div>
     </div>
@@ -7434,7 +7434,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
   <div class="backupConfirmBox" style="max-height:80vh; overflow-y:auto;">
     <div class="backupConfirmIconWrap"><svg viewBox="0 0 40 34" width="52" height="44"><polygon points="14,2 26,2 38,22 26,22" fill="#34a853"/><polygon points="8,32 20,32 26,22 14,22" fill="#ffbc04"/><polygon points="2,22 14,2 20,12 8,32" fill="#4285f4"/></svg></div>
     <h3>Select a Backup</h3>
-    <p style="font-size:12.5px; color:var(--muted); line-height:1.6; margin-top:2px;">These AIO POS backup files were found in your Google Drive — tap the one you want to restore:</p>
+    <p style="font-size:12.5px; color:var(--muted); line-height:1.6; margin-top:2px;">These Dukandar backup files were found in your Google Drive — tap the one you want to restore:</p>
     <div id="gdriveFileListWrap" style="text-align:left; margin-top:10px;"></div>
     <button class="backupConfirmCloseBtn" style="background:#f1f5f9; color:var(--text); margin-top:8px;" onclick="closeGDriveRestoreModal()">Cancel</button>
   </div>
@@ -7659,13 +7659,13 @@ function storeIsHydrating(){ return _storeHydrating; }
 // اصل مسئلہ: پہلے پورا ایپ صرف رن ٹائم میموری میں چلتا تھا — نئی پراڈکٹس، کسٹمرز، انوائسز وغیرہ
 // ایپ بند ہوتے ہی ضائع ہو جاتے تھے اور صرف شروعاتی Demo ڈیٹا (Lipton, Sugar) واپس آتا تھا۔
 // اب یہ سب localStorage میں مستقل محفوظ ہوتا ہے — بند/دوبارہ کھولنے پر بھی موجود رہے گا۔
-const STORAGE_PREFIX = 'aioPos_';
+const STORAGE_PREFIX = 'dk_';
 
 /* =====================================================================
    ☁️ CLOUD SYNC — Multi-Device / Multi-Employee (Fruit Mandi کے ثابت شدہ
    طریقے کی بنیاد پر — REST API، بغیر کسی بیرونی Firebase SDK کے)
    ---------------------------------------------------------------------
-   ⚠️ یہ AIO POS کا اپنا، الگ Firebase پروجیکٹ ہے (aio-pos-backup) —
+   ⚠️ یہ Dukandar کا اپنا، الگ Firebase پروجیکٹ ہے (aio-pos-backup) —
    Fruit Mandi کے پروجیکٹ سے مکمل الگ، تاکہ دونوں کا ڈیٹا کبھی مکس نہ ہو۔
 
    ہر کاروبار (اس ایپ کا ہر گاہک) ایک منفرد "Business Code" رکھتا ہے۔
@@ -8558,7 +8558,7 @@ let customerOrdersData = loadFromStorage('customerOrders', []);
 async function pushStoreInfoToCloud(){
   const bizId = getOrCreateBusinessId();
   const s = AppState.settings;
-  const payload = { businessName: s.businessName || 'AIO POS', businessPhone: s.businessPhone || '' };
+  const payload = { businessName: s.businessName || 'Dukandar', businessPhone: s.businessPhone || '' };
   const payloadJSON = JSON.stringify(payload);
   if(aioLastPushedJSON['storeinfo'] === payloadJSON) return true;
   try{
@@ -8738,7 +8738,7 @@ async function hashPin(pin){
 // بغیر کسی تبدیلی کے ویسے ہی کام کرتے ہیں) — صرف localStorage میں SAVE کرتے وقت تصویر الگ کر کے
 // IndexedDB میں بھیجی جاتی ہے، اور شروع میں LOAD کے بعد واپس میموری میں جوڑ دی جاتی ہے۔
 // =====================================================================
-const AIO_IMG_DB_NAME = 'aiopos_images_v1';
+const AIO_IMG_DB_NAME = 'dk_images_v1';
 const AIO_IMG_STORE = 'images';
 let aioImgDbPromise = null;
 function openImgDb(){
@@ -9361,7 +9361,7 @@ async function restoreFromGoogleDrive(){
 function renderGDriveFileList(files){
   const wrap = document.getElementById('gdriveFileListWrap');
   if(files.length === 0){
-    wrap.innerHTML = '<div style="text-align:center; color:var(--muted); padding:20px 10px;">No AIO POS backup file was found in this Google account.</div>';
+    wrap.innerHTML = '<div style="text-align:center; color:var(--muted); padding:20px 10px;">No Dukandar backup file was found in this Google account.</div>';
     return;
   }
   wrap.innerHTML = files.map(f => {
@@ -9402,7 +9402,7 @@ async function selectGDriveBackupFile(fileId, fileName){
     });
     if(!backup.products || !backup.customers){
       hideThinProgress();
-      showBackupConfirmModal('error', fileName, {message:'This does not look like a valid AIO POS backup file.'});
+      showBackupConfirmModal('error', fileName, {message:'This does not look like a valid Dukandar backup file.'});
       return;
     }
     updateThinProgress(100);
@@ -9484,7 +9484,7 @@ function importBackupData(event){
     try{
       const backup = JSON.parse(e.target.result);
       if(!backup.products || !backup.customers){
-        showBackupConfirmModal('error', file.name, {message:'This does not look like a valid AIO POS backup file.'});
+        showBackupConfirmModal('error', file.name, {message:'This does not look like a valid Dukandar backup file.'});
         return;
       }
       // ---------- منتخب فائل عارضی طور پر یاد رکھیں — اصل بحالی صرف اسی وقت ہو جب صارف خوبصورت تصدیقی پیغام میں "Yes, Restore" دبائے ----------
@@ -9638,7 +9638,7 @@ const DEFAULT_SETTINGS = {
   trackInventory: false, // ---------- ڈیفالٹ آف — سٹاک ختم ہونے پر بھی بل بنتا رہے، مائنس میں جائے (موجودہ رویہ) ----------
   taxPercent: 0,
   invoiceStyle: 'thermal', // 'thermal' | 'a4' — تھرمل رسید یا رنگین A4 بزنس انوائس
-  // ---------- دکان کی اپنی معلومات — بل کے اوپر نظر آئیں گی (خالی ہوں تو "AIO POS" ڈیفالٹ کے طور پر آئے گا) ----------
+  // ---------- دکان کی اپنی معلومات — بل کے اوپر نظر آئیں گی (خالی ہوں تو "Dukandar" ڈیفالٹ کے طور پر آئے گا) ----------
   businessName: '',
   businessAddress: '',
   businessPhone: '',
@@ -9714,7 +9714,7 @@ const DEFAULT_SETTINGS = {
   printSortAlpha: false,        // آئٹمز حروفِ تہجی کی ترتیب میں پرنٹ ہوں (بصورتِ دیگر جس ترتیب میں شامل کیے، اسی میں)
   printShowSalesman: false,     // بل کس سیلز مین نے بنایا، اس کا نام پرنٹ ہو
   printShowPaymentAccount: false, // فوٹر میں وہ Payment Accounts دکھائیں جن پر "Show on Receipt" ✅ ٹِک ہو
-  printShowBranding: false,     // فوٹر میں چھوٹی سی "Powered by AIO POS" لائن
+  printShowBranding: false,     // فوٹر میں چھوٹی سی "Powered by Dukandar" لائن
   printFontScale: 100,          // 85–130 (%) — پورے پرنٹ شدہ بل کی لکھائی کا سائز
   printRowScale: 100,            // 70–150 (%) — آئٹمز ٹیبل کی ہر لائن کی اونچائی (↕ Row)
   printBoldItems: true,          // آئٹم کے نام بولڈ ہوں یا باریک (Thin)
@@ -10693,10 +10693,10 @@ function navOnDragEnd(){
 
 function renderHomeBusinessCard(){
   const s = AppState.settings;
-  // ---------- AIO1210MO021: دکان کا نام اوپر والی پٹی میں — "AIO POS" دو بار نہ لکھا جائے ----------
+  // ---------- AIO1210MO021: دکان کا نام اوپر والی پٹی میں — "Dukandar" دو بار نہ لکھا جائے ----------
   const topBrand = document.getElementById('mobileBrandText');
-  if(topBrand) topBrand.textContent = (s.businessName && s.businessName.trim()) ? s.businessName.trim() : '🧾 AIO POS';
-  document.getElementById('hbcBusinessName').textContent = s.businessName || 'AIO POS';
+  if(topBrand) topBrand.textContent = (s.businessName && s.businessName.trim()) ? s.businessName.trim() : '🧾 Dukandar';
+  document.getElementById('hbcBusinessName').textContent = s.businessName || 'Dukandar';
   document.getElementById('hbcOwnerName').textContent = s.ownerName || '';
   document.getElementById('hbcPhone').textContent = s.businessPhone || '';
   document.getElementById('hbcOwnerName').style.display = s.ownerName ? 'block' : 'none';
@@ -10804,7 +10804,7 @@ function openDevChat(context){
 // ---------- 🖼️ ایپ کا پوسٹر شیئر کریں — خوبصورت تصویر (لوگو، فائدے، پلے اسٹور لنک، ڈویلپر کا نمبر) + ساتھ لکھا پیغام۔
 // MCS والے پوسٹر کی طرح: لوگ تصویر دیکھ کر سمجھ جائیں کہ ایپ کیا کرتی ہے اور لنک سے فوراً ڈاؤن لوڈ کر لیں ----------
 const APP_POSTER = {
-  name: 'AIO POS',
+  name: 'Dukandar',
   subtitle: 'BILLING • STOCK • UDHAAR • PROFIT',
   tagline: 'دکان کا مکمل حساب — ایک ہی ایپ میں',
   badge: '7 دن بالکل مفت ٹرائل',
@@ -11111,7 +11111,7 @@ function appPosterCaption(){
     '✅ *ڈاؤن لوڈ کرنے کے فائدے:*',
     ...P.benefits.map(b=>'✔️ ' + b),
     '',
-    '🎉 *نیا اعلان — AIO POS اب ملٹی ڈیوائس!*',
+    '🎉 *نیا اعلان — Dukandar اب ملٹی ڈیوائس!*',
     ...MULTI_POSTER.points.map(b=>'📲 ' + b),
     '📦 ' + MULTI_POSTER.packs,
     '',
@@ -11176,10 +11176,10 @@ function buildDevChatMessage(){
 function buildDevChatMessageBody(){
   if(devChatContext === 'subscription'){
     // ---------- اگر کیلکولیٹر سے دن/قیمت منتخب ہوں تو پیغام میں شامل کریں، ورنہ عام دلچسپی کا پیغام بھیجیں ----------
-    return `Dear Developer,\nI have a question about my AIO POS subscription:\n\n\n`;
+    return `Dear Developer,\nI have a question about my Dukandar subscription:\n\n\n`;
   }
   // ---------- مسئلہ رپورٹ کرنے کا پیغام — خود بھرنے کے لیے خالی جگہ کے ساتھ ----------
-  return `Dear Developer,\nI am using AIO POS. I noticed the following issue and my suggestion is:\n\n\n`;
+  return `Dear Developer,\nI am using Dukandar. I noticed the following issue and my suggestion is:\n\n\n`;
 }
 
 // ---------- 🆘 "Trouble Subscribing?" — Trial ختم ہونے کے قریب، یا Package Plans میں، ان لوگوں کے لیے
@@ -11195,7 +11195,7 @@ function buildDevChatMessageBody(){
 function emailDeveloper(){
   devChatContext = 'support';
   const contact = getDeveloperContact();
-  window.open(`mailto:${contact.email}?subject=${encodeURIComponent('AIO POS - Support')}&body=${encodeURIComponent(buildDevChatMessage())}`, '_blank');
+  window.open(`mailto:${contact.email}?subject=${encodeURIComponent('Dukandar - Support')}&body=${encodeURIComponent(buildDevChatMessage())}`, '_blank');
 }
 
 function saveDevChatContactFields(){
@@ -11213,7 +11213,7 @@ function sendDevChat(channel){
   const msg = buildDevChatMessage();
   const contact = getDeveloperContact();
   if(channel === 'email'){
-    window.open(`mailto:${contact.email}?subject=${encodeURIComponent(devChatContext === 'subscription' ? 'AIO POS - Subscription Query' : 'AIO POS - Support')}&body=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`mailto:${contact.email}?subject=${encodeURIComponent(devChatContext === 'subscription' ? 'Dukandar - Subscription Query' : 'Dukandar - Support')}&body=${encodeURIComponent(msg)}`, '_blank');
   }
   document.getElementById('devChatPanel').classList.remove('show');
 }
@@ -11246,7 +11246,7 @@ function applyLoginMode(){
   const trialBtn = document.getElementById('loginTrialBtn');
   if(!isSubscriptionActive()){
     ls.classList.add('loginExpired');
-    if(heading) heading.textContent = 'AIO POS';
+    if(heading) heading.textContent = 'Dukandar';
     if(trialBtn){
       trialBtn.style.display = 'block';
       trialBtn.textContent = '🎟️ Select Activation';
@@ -11255,10 +11255,10 @@ function applyLoginMode(){
     }
   } else if(!isPinGateNeeded()){
     ls.classList.add('loginQuick');
-    if(heading) heading.textContent = 'Welcome to AIO POS';
+    if(heading) heading.textContent = 'Welcome to Dukandar';
     if(trialBtn) trialBtn.style.display = 'none';
   } else {
-    if(heading) heading.textContent = 'AIO POS Login';
+    if(heading) heading.textContent = 'Dukandar Login';
     if(trialBtn) trialBtn.style.display = 'none';
   }
   // ---------- نئی انسٹالیشن پر خریداری چیک جاری ہو تو Enter رکا رہے ----------
@@ -11630,8 +11630,8 @@ async function enrollTouchId(user){
     const cred = await navigator.credentials.create({
       publicKey:{
         challenge: tidRandomBytes(32),
-        rp:{ name:'AIO POS' },
-        user:{ id: tidRandomBytes(16), name: user.name || 'user', displayName: user.name || 'AIO POS User' },
+        rp:{ name:'Dukandar' },
+        user:{ id: tidRandomBytes(16), name: user.name || 'user', displayName: user.name || 'Dukandar User' },
         pubKeyCredParams:[{ type:'public-key', alg:-7 }, { type:'public-key', alg:-257 }],
         authenticatorSelection:{ authenticatorAttachment:'platform', userVerification:'required', residentKey:'preferred' },
         timeout:60000,
@@ -17118,7 +17118,7 @@ function scanEscAttr(v){
   return (v == null ? '' : String(v)).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 
-// ---------- پراڈکٹ ٹیبل کے کالمز — بالکل وہی ترتیب اور نام جو AIO POS کی اپنی CSV/PRODUCT_CSV_HEADERS میں استعمال ہوتے ہیں،
+// ---------- پراڈکٹ ٹیبل کے کالمز — بالکل وہی ترتیب اور نام جو Dukandar کی اپنی CSV/PRODUCT_CSV_HEADERS میں استعمال ہوتے ہیں،
 //   تاکہ سکین شدہ ڈیٹا اور CSV امپورٹ دونوں ایک ہی فارمیٹ پر رہیں اور کوئی خانہ ادھر ادھر نہ ہو ----------
 // ---------- ترتیب: Product Name کے فوراً بعد Purchase Price → Sale Price → Stock سیدھے سیدھے آنے چاہیے
 //   (پہلے یہ Category/Variant/Barcode کے بعد آتے تھے) — باقی کالمز (Category, Variant, Barcode, Wholesale وغیرہ) ان کے بعد ----------
@@ -19985,7 +19985,7 @@ async function renderDiaryTransactionPoster(entry, historyIdx, note){
   ctx.fillText(AppState.settings.businessPhone || '', cardX + 14, y + footerH/2 + 4);
   ctx.textAlign = 'right';
   ctx.font = `700 13px Poppins, sans-serif`;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', cardX + cardW - 14, y + footerH/2 - 3);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', cardX + cardW - 14, y + footerH/2 - 3);
   ctx.font = `500 10.5px Poppins, sans-serif`;
   ctx.globalAlpha = 0.9;
   ctx.fillText(AppState.settings.ownerName || '', cardX + cardW - 14, y + footerH/2 + 12);
@@ -20113,7 +20113,7 @@ async function renderDiaryFullLedgerPoster(entry, note){
   ctx.fillText(AppState.settings.businessPhone || '', cardX + 14, y + footerH/2 + 4);
   ctx.textAlign = 'right';
   ctx.font = `700 13px Poppins, sans-serif`;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', cardX + cardW - 14, y + footerH/2 - 3);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', cardX + cardW - 14, y + footerH/2 - 3);
   ctx.font = `500 10.5px Poppins, sans-serif`;
   ctx.globalAlpha = 0.9;
   ctx.fillText(AppState.settings.ownerName || '', cardX + cardW - 14, y + footerH/2 + 12);
@@ -20761,7 +20761,7 @@ function buildQuickContactIcons(phone, name, dueAmount, dueType){
       <span class="prIconBtn cDisabled">✉️</span>`;
   }
   const digits = formatPhoneForWhatsApp(phone);
-  let msg = `Hello ${name}, this is a message from AIO POS.`;
+  let msg = `Hello ${name}, this is a message from Dukandar.`;
   if(dueAmount > 0){
     msg = dueType === 'receivable'
       ? `Dear ${name}, your outstanding balance with us is Rs. ${dueAmount.toLocaleString()}. Please settle at your earliest convenience. Thank you!`
@@ -20810,7 +20810,7 @@ function partyContactIcons(phone, name, dueAmount, dueType){
     return `<span class="ptyIc off">${PTY_SVG.call}</span><span class="ptyIc off">${PTY_SVG.wa}</span><span class="ptyIc off">${PTY_SVG.sms}</span>`;
   }
   const digits = formatPhoneForWhatsApp(phone);
-  let msg = `Hello ${name}, this is a message from ${AppState.settings.businessName || 'AIO POS'}.`;
+  let msg = `Hello ${name}, this is a message from ${AppState.settings.businessName || 'Dukandar'}.`;
   if(dueAmount > 0){
     msg = dueType === 'receivable'
       ? `Dear ${name}, your outstanding balance with us is Rs. ${dueAmount.toLocaleString()}. Please settle at your earliest convenience. Thank you!`
@@ -21461,7 +21461,7 @@ function partyStatementLines(){
 function printPartyStatement(){
   const o = partyStatementLines(); if(!o) return;
   const {st, f, sup} = o;
-  const shop = stEsc(AppState.settings.businessName || 'AIO POS');
+  const shop = stEsc(AppState.settings.businessName || 'Dukandar');
   const closing = f.rows.length ? f.rows[f.rows.length - 1].bal : f.before;
   const rowsHtml = (f.before ? `<tr class="o"><td></td><td>Earlier balance</td><td></td><td></td><td>${stBalTxt(sup, f.before)}</td></tr>` : '') +
     f.rows.map(x => `<tr><td>${formatDateDMY(x.date)}</td><td>${stEsc(x.text)}</td><td class="r">${x.dr ? stMoney(x.dr) : ''}</td><td class="g">${x.cr ? stMoney(x.cr) : ''}</td><td>${stBalTxt(sup, x.bal)}</td></tr>`).join('');
@@ -23963,7 +23963,7 @@ async function renderAdvOrderToCanvas(order){
   ctx.textAlign = 'center';
   ctx.font = F('bold 24px');
   ctx.fillStyle = '#000';
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, y); y += 24 * scale;
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, y); y += 24 * scale;
 
   if(AppState.settings.businessAddress || AppState.settings.businessPhone){
     ctx.font = F('12px');
@@ -24273,7 +24273,7 @@ async function renderPoToCanvas(){
   ctx.textAlign = 'center';
   ctx.font = F('bold 24px');
   ctx.fillStyle = '#000';
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, y); y += 24 * scale;
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, y); y += 24 * scale;
 
   if(AppState.settings.businessAddress || AppState.settings.businessPhone){
     ctx.font = F('12px');
@@ -25242,7 +25242,7 @@ async function renderReturnReceiptToCanvas(inv, picks, totalRefund, method){
   ctx.textAlign = 'center';
   ctx.fillStyle = '#0f172a';
   ctx.font = "800 20px Poppins, sans-serif";
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', cx, y);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', cx, y);
   y += 32;
 
   ctx.fillStyle = '#fee2e2';
@@ -26213,7 +26213,7 @@ function drDayReportObj(d){
   const body = rows.map((p, i) => { const o = Number(p.balance_before) || 0, g = Number(p.amount) || 0, l = Number(p.balance_after) || 0; tOld += o; tGot += g; tLeft += Math.max(0, l);
     return [String(i + 1), p.party_name || '', drNum(o), drNum(g), drFmtRem(l), [tm(p), p.method || ''].filter(Boolean).join(' · ')]; });
   return {
-    shop: AppState.settings.businessName || 'AIO POS', phone: AppState.settings.businessPhone || '',
+    shop: AppState.settings.businessName || 'Dukandar', phone: AppState.settings.businessPhone || '',
     title: 'Daily Recovery Report', subtitle: drNiceDate(d) + (d === drToday() ? ' (Today)' : ''),
     meta: [['Entries', String(rows.length)], ['Total received', drMoney(tGot)], ['Still remaining', drMoney(tLeft)]],
     cols: [{h:'#', w:.06}, {h:'Customer', w:.31}, {h:'Old balance', w:.16, a:'r'}, {h:'Received', w:.16, a:'r'}, {h:'Remaining', w:.14, a:'r'}, {h:'Time · Method', w:.17}],
@@ -26279,7 +26279,7 @@ function drCustReportObj(){
   const tot = rows.reduce((s, p) => s + (Number(p.amount) || 0), 0);
   const period = (!DRC.from && !DRC.to) ? 'All time' : (DRC.from ? drNiceDate(DRC.from) : 'Start') + ' to ' + (DRC.to ? drNiceDate(DRC.to) : drNiceDate(drToday()));
   return {
-    shop: AppState.settings.businessName || 'AIO POS', phone: AppState.settings.businessPhone || '',
+    shop: AppState.settings.businessName || 'Dukandar', phone: AppState.settings.businessPhone || '',
     title: 'Recovery Statement', subtitle: c.name + (c.phone ? ' · ' + c.phone : '') + ' · ' + period,
     meta: [['Payments', String(rows.length)], ['Total received', drMoney(tot)], ['Current balance', drMoney(drDue(c))]],
     cols: [{h:'#', w:.07}, {h:'Date', w:.17}, {h:'Old balance', w:.19, a:'r'}, {h:'Received', w:.19, a:'r'}, {h:'Balance after', w:.19, a:'r'}, {h:'Method', w:.19}],
@@ -26447,7 +26447,7 @@ async function renderRecoveryPoster(o){
   ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.font = '700 13px Poppins, sans-serif';
   ctx.fillText(AppState.settings.businessPhone || '', cardX + 14, y + footerH / 2 + 4);
   ctx.textAlign = 'right'; ctx.font = '700 13px Poppins, sans-serif';
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', cardX + cardW - 14, y + footerH / 2 - 3);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', cardX + cardW - 14, y + footerH / 2 - 3);
   ctx.font = '500 10.5px Poppins, sans-serif'; ctx.globalAlpha = 0.9;
   ctx.fillText(AppState.settings.ownerName || '', cardX + cardW - 14, y + footerH / 2 + 12); ctx.globalAlpha = 1;
   return canvas;
@@ -26921,7 +26921,7 @@ async function renderPaymentReceiptToCanvas(p){
   ctx.fillStyle = '#fff';
   ctx.textAlign = 'center';
   ctx.font = `800 24px Poppins, sans-serif`;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', W/2, 40);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', W/2, 40);
   ctx.font = `600 15px Poppins, sans-serif`;
   ctx.globalAlpha = 0.9;
   ctx.fillText(p.direction === 'in' ? 'Payment Receipt — Received' : 'Payment Receipt — Paid', W/2, 64);
@@ -27384,7 +27384,7 @@ let nextUserId = loadFromStorage('nextUserId', 4);
 // ---------- Screen Authorization: مکمل فہرست — سائیڈ مینیو کی ہر ایک اسکرین یہاں شامل ہے،
 // کوئی بھی اسکرین ہارڈ کوڈڈ/خودکار نہیں دی جاتی۔ 100% فیصلہ ایڈمن کا ہے — جتنی اسکرینز ایڈمن کسی
 // ملازم کو Assign کرے، بالکل اتنی ہی ملیں گی، ایک زیادہ یا کم نہیں (Fruit Mandi POS کے
-// ASSIGNABLE_SCREENS طریقے کی نقل، مگر یہاں AIO POS کی اپنی مکمل اسکرین فہرست ہے) ----------
+// ASSIGNABLE_SCREENS طریقے کی نقل، مگر یہاں Dukandar کی اپنی مکمل اسکرین فہرست ہے) ----------
 const ASSIGNABLE_SCREENS = [
   {key:'home', label:'🏠 Home'},
   {key:'billing', label:'🛒 Billing'},
@@ -27897,7 +27897,7 @@ async function generateBillHistoryReport(){
   ctx.textAlign = 'center';
   ctx.fillStyle = '#064e1b';
   ctx.font = `800 26px Poppins, sans-serif`;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', W/2, 40);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', W/2, 40);
   ctx.font = `600 14px Poppins, sans-serif`;
   ctx.fillStyle = '#475569';
   if(allVoided){ ctx.font = `800 18px Poppins, sans-serif`; ctx.fillStyle = '#b91c1c'; }
@@ -27980,7 +27980,7 @@ function openBillFromHistory(invoiceId){
   }
   document.getElementById('bhBar').innerHTML = `<div class="bhBarRow">${row1}</div><div class="bhBarRow">${row2}</div>`;
 }
-function bhGoHome(){   /* AIO#303: بل بند کر کے سیدھا Home */
+function bhGoHome(){   /* DK#001: بل بند کر کے سیدھا Home */
   closeInvoicePreview();
   goTo('home');
 }
@@ -28431,7 +28431,7 @@ async function renderInvoiceToCanvas(invoice, paperWidthMM = 80, highlightMatchK
   ctx.textAlign = 'center';
   ctx.font = F('bold 26px');
   ctx.fillStyle = '#1a1a1a'; // ---------- سفید پس منظر پر ہمیشہ گہرا رنگ — تھیم چاہے گہرا ہو، یہ متن ابھی تک بینر کے اوپر نہیں گیا ----------
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, y); y += 26;
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, y); y += 26;
 
   // ---------- دکان کا پتہ/فون ہو تو دکھائیں ----------
   if(AppState.settings.businessAddress || AppState.settings.businessPhone){
@@ -28914,7 +28914,7 @@ async function renderInvoiceToA4Canvas(invoice, highlightMatchKey = null){
   ctx.fillStyle = '#ffffff';
   ctx.textAlign = 'center';
   ctx.font = F('bold 30px');
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, Math.round(headerBandH*0.46), Math.round(pxWidth*0.5));
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, Math.round(headerBandH*0.46), Math.round(pxWidth*0.5));
   ctx.font = F('14px');
   let hy = Math.round(headerBandH*0.67);
   const hyStep = Math.round(18*fscale);
@@ -29930,7 +29930,7 @@ function buildInvoicePlainText(invoice){
   invoice = cleanInvoiceNames(invoice);
   const cols = (AppState.settings.paperWidth || 80) === 80 ? 42 : 32;
   const lines = [];
-  lines.push(centerMono(AppState.settings.businessName || 'AIO POS', cols));
+  lines.push(centerMono(AppState.settings.businessName || 'Dukandar', cols));
   if(AppState.settings.businessPhone) lines.push(centerMono(AppState.settings.businessPhone, cols));
   const d = new Date(invoice.created_at);
   const dd = String(d.getDate()).padStart(2,'0'), mm = String(d.getMonth()+1).padStart(2,'0'), yy = String(d.getFullYear()).slice(-2);
@@ -29978,7 +29978,7 @@ function buildAdvOrderPlainText(order){
   order = cleanInvoiceNames(order);
   const cols = (AppState.settings.paperWidth || 80) === 80 ? 42 : 32;
   const lines = [];
-  lines.push(centerMono(AppState.settings.businessName || 'AIO POS', cols));
+  lines.push(centerMono(AppState.settings.businessName || 'Dukandar', cols));
   const d = new Date(order.createdAt);
   const dd = String(d.getDate()).padStart(2,'0'), mm = String(d.getMonth()+1).padStart(2,'0'), yy = String(d.getFullYear()).slice(-2);
   lines.push(centerMono(`Advance Order #${order.id} — ${dd}/${mm}/${yy}`, cols));
@@ -30017,7 +30017,7 @@ function buildPoPlainText(po, supplier){
   const cols = (AppState.settings.paperWidth || 80) === 80 ? 42 : 32;
   const lines = [];
   const received = po.status === 'received';
-  lines.push(centerMono(AppState.settings.businessName || 'AIO POS', cols));
+  lines.push(centerMono(AppState.settings.businessName || 'Dukandar', cols));
   lines.push(centerMono(received ? 'GOODS RECEIVED' : 'PURCHASE ORDER', cols));
   lines.push(centerMono('Supplier: ' + (supplier?.name || '—'), cols));
   if(supplier?.phone) lines.push(centerMono(supplier.phone, cols));
@@ -30704,7 +30704,7 @@ function renderStaffDevicesCard(){
     el.innerHTML = `<h3>👥 Staff &amp; Devices</h3>
       ${planMaxDevices() < 99 ? `<div class="mdPlan${planMaxDevices() < 2 ? ' full' : ''}"><span>📦 Your package <b>${planName(planMaxDevices())}</b></span><span>${planMaxDevices()} device${planMaxDevices() > 1 ? 's' : ''}${AppState.settings.isOnFreeTrial ? ' (trial)' : ''}</span>${planMaxDevices() < PLAN_MAX_PACK || AppState.settings.isOnFreeTrial ? `<button type="button" onclick="openPackagePlansModal(2)">⬆️ Upgrade</button>` : ''}</div>` : ''}
       <div class="settingsHint">Run your shop on <b>more phones with the same data</b> — you and your staff each log in with your own PIN. Bills, stock, customers and payments update on every device.</div>
-      <div class="mdSteps">1️⃣ Turn on here (this device becomes the owner's device)<br>2️⃣ Your staff opens AIO POS on their phone → creates an <b>AIO ID</b> → sends it to you<br>3️⃣ Paste that ID in the green box below → ✅ Save — their phone connects by itself</div>
+      <div class="mdSteps">1️⃣ Turn on here (this device becomes the owner's device)<br>2️⃣ Your staff opens Dukandar on their phone → creates an <b>Shop ID</b> → sends it to you<br>3️⃣ Paste that ID in the green box below → ✅ Save — their phone connects by itself</div>
       <button type="button" class="mdBigBtn" onclick="enableMultiDevice()">📲 Turn on Multi-Device</button>`;
     return;
   }
@@ -30719,7 +30719,7 @@ function renderStaffDevicesCard(){
     </div>`).join('') : '<div class="settingsHint">No devices yet.</div>';
   el.innerHTML = `<h3>👥 Staff &amp; Devices</h3>
     <div class="mdStatus" style="color:${stCol};">${map[cloudSyncStatus] || ''}</div>
-    ${owner ? `<div class="mdSteps" style="margin-top:0">➕ <b>Add a staff phone:</b> ask your staff for their <b>AIO ID</b> (on their login screen) → paste it in the green box at the top of this page → ✅ Save. Their phone connects by itself.</div>
+    ${owner ? `<div class="mdSteps" style="margin-top:0">➕ <b>Add a staff phone:</b> ask your staff for their <b>Shop ID</b> (on their login screen) → paste it in the green box at the top of this page → ✅ Save. Their phone connects by itself.</div>
     <details class="mdMore" style="margin:6px 0"><summary style="cursor:pointer;font-size:12.5px;font-weight:800;color:#64748b">⚙️ More — Shop Code (not needed any more)</summary>
     <div class="mdCode"><b>${mdEsc(s.businessId)}</b></div>
     <div class="mdRow2"><button type="button" class="mdBigBtn ghost" onclick="copyShopCode()">📋 Copy</button><button type="button" class="mdBigBtn ghost" onclick="shareShopCode()">📤 WhatsApp</button></div></details>
@@ -31034,7 +31034,7 @@ function printGunCommandCard(){
   const ctx = sheet.getContext('2d');
   ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, sheet.width, sheet.height);
   ctx.fillStyle = '#000'; ctx.textAlign = 'center';
-  ctx.font = 'bold 15px Arial'; ctx.fillText('AIO POS — Scanner Gun Commands', W / 2, 24);
+  ctx.font = 'bold 15px Arial'; ctx.fillText('Dukandar — Scanner Gun Commands', W / 2, 24);
   items.forEach(([code, label], i) => {
     const y = 40 + i * blockH;
     const bc = document.createElement('canvas');
@@ -31696,8 +31696,8 @@ async function purchaseViaPlayBilling(sku, days){
       who = who || st.businessName || '';
       const n = Math.max(1, Number(planDevicesFromSku(sku)) || 1);
       const plan = lifetime ? 'Lifetime License' : (days >= 360 ? '1 Year' : (Math.round(days / 30) || 1) + (Math.round(days / 30) > 1 ? ' Months' : ' Month')) + ' Subscription';
-      if(typeof window.pbtCongrats === 'function') window.pbtCongrats({ lang: 'en', app: 'AIO POS', name: who, plan, until: newExpiry, life: lifetime, key: STORAGE_PREFIX + 'congratsLast',
-        perks: ['✅ All features of AIO POS are now unlocked', '🧾 Unlimited bills, stock, purchases & reports', (n > 1 ? '📱 Works on ' + n + ' phones with live sync' : '📱 Your full shop record on your phone'), '☁️ Your records stay safe with backup'] });
+      if(typeof window.pbtCongrats === 'function') window.pbtCongrats({ lang: 'en', app: 'Dukandar', name: who, plan, until: newExpiry, life: lifetime, key: STORAGE_PREFIX + 'congratsLast',
+        perks: ['✅ All features of Dukandar are now unlocked', '🧾 Unlimited bills, stock, purchases & reports', (n > 1 ? '📱 Works on ' + n + ' phones with live sync' : '📱 Your full shop record on your phone'), '☁️ Your records stay safe with backup'] });
       else alert(lifetime ? '♾️ Lifetime License activated via Google Play — it never expires. Thank you!' : '✅ Subscription activated successfully via Google Play!');
     }catch(e){ alert('✅ Subscription activated successfully via Google Play!'); }
   } catch(err){
@@ -32002,17 +32002,17 @@ document.addEventListener('visibilitychange', () => { if(document.visibilityStat
 let ppPhones = 1; // AIO2810WE113: Package Plans میں چنے گئے فون (1 = صرف میں)
 function pbAutoReload(){
   try{
-    const last = Number(localStorage.getItem('aioPos_pbReloadAt') || 0);
+    const last = Number(localStorage.getItem('dk_pbReloadAt') || 0);
     if(Date.now() - last < 20 * 60 * 1000) return false;
-    localStorage.setItem('aioPos_pbReloadAt', String(Date.now()));
-    sessionStorage.setItem('aioPos_pbReopen', String(parseInt(ppPhones) || 1));
+    localStorage.setItem('dk_pbReloadAt', String(Date.now()));
+    sessionStorage.setItem('dk_pbReopen', String(parseInt(ppPhones) || 1));
     const w = document.getElementById('packagePlansWrap');
     if(w) w.innerHTML = '<div style="text-align:center;padding:26px 10px;font-weight:700;color:var(--text)">🔄 Reconnecting to Google Play…<div style="font-size:12px;color:var(--muted);margin-top:8px;font-weight:600">The app will refresh once and open the plans again.</div></div>';
     setTimeout(() => { try{ location.reload(); }catch(e){} }, 900);
     return true;
   }catch(e){ return false; }
 }
-try{ const _pr = sessionStorage.getItem('aioPos_pbReopen'); if(_pr){ sessionStorage.removeItem('aioPos_pbReopen'); window.addEventListener('load', () => setTimeout(() => { try{ openPackagePlansModal(parseInt(_pr) || 1); }catch(e){} }, 2500)); } }catch(e){}
+try{ const _pr = sessionStorage.getItem('dk_pbReopen'); if(_pr){ sessionStorage.removeItem('dk_pbReopen'); window.addEventListener('load', () => setTimeout(() => { try{ openPackagePlansModal(parseInt(_pr) || 1); }catch(e){} }, 2500)); } }catch(e){}
 function setPlanPhones(n){ ppPhones = Math.min(PLAN_MAX_PACK, Math.max(1, parseInt(n) || 1)); renderPackagePlansView(); }
 function openPackagePlansModal(phones){
   ppPhones = Math.min(PLAN_MAX_PACK, Math.max(1, parseInt(phones) || parseInt(AppState.settings.planDevices) || 1));
@@ -32052,9 +32052,9 @@ function renderPackagePlansView(){
        ایک بار خود ایپ تازہ (reload) کر کے Package Plans دوبارہ کھولتی ہے (20 منٹ میں ایک بار، تاکہ چکر نہ بنے) */
     if(_kind === 'clientAppUnavailable' && pbAutoReload()) return;
     const _msg = (_kind === 'notInApp')
-      ? 'Please open AIO POS from the app icon installed from Google Play.'
+      ? 'Please open Dukandar from the app icon installed from Google Play.'
       : (_kind === 'clientAppUnavailable')
-        ? '<div style="text-align:left;line-height:1.7">1️⃣ Open <b>Play Store</b> → tap your photo (top right) → make sure the <b>same Google account</b> that installed AIO POS is selected.<br>2️⃣ In Play Store search <b>AIO POS</b> — if it says <b>Update</b>, update it.<br>3️⃣ Close AIO POS fully (swipe away from recent apps) and open it again.<br><small style="color:var(--muted)">Your current subscription and data are safe — this only affects buying a new plan.</small></div>'
+        ? '<div style="text-align:left;line-height:1.7">1️⃣ Open <b>Play Store</b> → tap your photo (top right) → make sure the <b>same Google account</b> that installed Dukandar is selected.<br>2️⃣ In Play Store search <b>Dukandar</b> — if it says <b>Update</b>, update it.<br>3️⃣ Close Dukandar fully (swipe away from recent apps) and open it again.<br><small style="color:var(--muted)">Your current subscription and data are safe — this only affects buying a new plan.</small></div>'
         : 'Google Play is not responding right now. Please tap <b>Try Again</b>. If it still does not open, close the app fully and open it again.';
     const _retryBtn = (_kind === 'notInApp') ? '' : `<button class="testPrintBtn" onclick="playBillingLoadFailed=false; playBillingDetailsCache=null; pbServiceCache=null; window.pbErrKind=''; renderPackagePlansView(); loadPlayBillingDetails().then(()=>renderPackagePlansView());">🔄 Try Again</button>`;
     wrap.innerHTML = `
@@ -32126,7 +32126,7 @@ function sharePackagePlansTextWhatsApp(){
     return;
   }
   const msg =
-    `📦 *AIO POS — Subscription Plans*\n\n` +
+    `📦 *Dukandar — Subscription Plans*\n\n` +
     lines.join('\n') + `\n\n` +
     `✅ First 7 days free trial.\n` +
     `🔄 3/6/12-month plans renew automatically; you can cancel anytime from Google Play.\n` +
@@ -32259,7 +32259,7 @@ async function buildPlansPosterBlob(){
   ctx.save();
   ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 6;
   ctx.textAlign = 'center'; ctx.fillStyle = '#ffffff'; ctx.font = `700 100px ${FONT}`;
-  ctx.fillText('AIO POS', W / 2, 410);
+  ctx.fillText('Dukandar', W / 2, 410);
   ctx.restore();
   ctx.textAlign = 'center';
   ctx.fillStyle = '#ffffff';
@@ -32319,7 +32319,7 @@ async function buildPlansPosterBlob(){
   ctx.fillRect(capX, by + 24, 3, 48);
   ctx.textAlign = 'center';
   ctx.fillStyle = '#fbcfe8'; ctx.font = `500 30px ${FONT}`;
-  ctx.fillText('or type "AIO POS" with a space — both work', W / 2, 980);
+  ctx.fillText('or type "Dukandar" with a space — both work', W / 2, 980);
 
   // ---------- پیکج کارڈ ----------
   const gold = ctx.createLinearGradient(W / 2 - 90, 0, W / 2 + 90, 0);
@@ -32450,7 +32450,7 @@ function savePlansPoster(){
 }
 async function sendPlansPosterToWhatsApp(){
   if(!plansPosterFile) return;
-  const caption = `AIO POS — the best billing app on Google Play. Search "AIOPOS" or "AIO POS".\n${PLAY_STORE_APP_LINK}`;
+  const caption = `Dukandar — the best billing app on Google Play. Search "AIOPOS" or "Dukandar".\n${PLAY_STORE_APP_LINK}`;
   try{
     if(navigator.canShare && navigator.canShare({ files: [plansPosterFile] })){
       await navigator.share({ files: [plansPosterFile], text: caption });
@@ -33615,7 +33615,7 @@ function saveMyAdsPoster(){
 
 async function shareMyAdsPoster(){
   const canvas = await getMyAdsPosterCanvas();
-  showImageSharePreview(canvas, 'AIO_POS_ad_poster.png', 'AIO POS & ERP', 'Check out this app for your business!');
+  showImageSharePreview(canvas, 'AIO_POS_ad_poster.png', 'Dukandar & ERP', 'Check out this app for your business!');
 }
 
 // =====================================================================
@@ -34070,7 +34070,7 @@ async function renderReportToCanvas(){
     result.lines.forEach((line, i) => ctx.fillText(line, centerX, startY + i*lineH));
     return startY + (result.lines.length - 1) * lineH;
   };
-  const nameFit = fitCenteredLines(AppState.settings.businessName || 'AIO POS', totalW, fsTitle, 'bold');
+  const nameFit = fitCenteredLines(AppState.settings.businessName || 'Dukandar', totalW, fsTitle, 'bold');
   const addrFit = AppState.settings.businessAddress ? fitCenteredLines(AppState.settings.businessAddress, totalW, fsSmall) : null;
   const phoneFit = AppState.settings.businessPhone ? fitCenteredLines(AppState.settings.businessPhone, totalW, fsSmall) : null;
   const titles = {pricelist:'Price List', inventory:'Inventory Report', profit:'Purchase / Sale / Profit Report', lowstock:'Low Stock Items'};
@@ -34486,7 +34486,7 @@ async function renderEodReportToCanvas(){
   const font = (w, n) => `${w} ${fs(n)}px ${FF}`;
   const fitText = (t, maxW, w, n) => { let z = n; ctx.font = font(w, z); while(z > 8 && ctx.measureText(t).width > maxW){ z -= 0.5; ctx.font = font(w, z); } return z; };
   // عنوان
-  const biz = AppState.settings.businessName || 'AIO POS';
+  const biz = AppState.settings.businessName || 'Dukandar';
   add(fs(34), y => { ctx.fillStyle = '#0f172a'; ctx.textAlign = 'center'; const z = fitText(biz, CW, 900, 22); ctx.font = font(900, z); ctx.fillText(biz, W / 2, y + fs(25)); });
   add(fs(40), y => { ctx.fillStyle = ACC; roundRectPath(ctx, M, y + fs(4), CW, fs(32), fs(8)); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.font = font(900, 15); ctx.fillText('END OF THE DAY REPORT', W / 2, y + fs(26)); });
   add(fs(26), y => { ctx.fillStyle = '#334155'; ctx.textAlign = 'center'; ctx.font = font(800, 12.5); ctx.fillText(eodDayText(eodDay), W / 2, y + fs(18)); });
@@ -34787,7 +34787,7 @@ async function renderTodaySaleReportToCanvas(){
     result.lines.forEach((line, i) => ctx.fillText(line, centerX, startY + i*lineH));
     return startY + (result.lines.length - 1) * lineH;
   };
-  const nameFit = fitCenteredLines(AppState.settings.businessName || 'AIO POS', totalW, fsTitle, 'bold');
+  const nameFit = fitCenteredLines(AppState.settings.businessName || 'Dukandar', totalW, fsTitle, 'bold');
   const addrFit = AppState.settings.businessAddress ? fitCenteredLines(AppState.settings.businessAddress, totalW, fsSmall) : null;
   const phoneFit = AppState.settings.businessPhone ? fitCenteredLines(AppState.settings.businessPhone, totalW, fsSmall) : null;
   const titleFit = fitCenteredLines("Today's Sale Report", totalW, fsSubtitle, 'bold');
@@ -34817,7 +34817,7 @@ async function renderTodaySaleReportToCanvas(){
   ctx.fillStyle = '#1a1a1a'; // ---------- سفید پس منظر پر ہمیشہ گہرا رنگ ----------
   ctx.font = `bold ${fsTitle}px ${fontFam}`;
   y += fsTitle;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, y);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, y);
   if(AppState.settings.businessAddress){
     y += Math.round(fsSmall * 1.6);
     ctx.font = `${fsSmall}px ${fontFam}`;
@@ -35042,7 +35042,7 @@ function buildMultiColumnReportPdf(orientation){
   pdf.setTextColor(26, 26, 26); // ---------- سفید صفحے پر ہمیشہ گہرا رنگ — تھیم رنگ صرف رنگین بینر/ہیڈر پر ----------
   pdf.setFont('helvetica', 'bold');
   pdf.setFontSize(16);
-  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'AIO POS'), pageW / 2, y + 6, {align:'center'});
+  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'Dukandar'), pageW / 2, y + 6, {align:'center'});
   y += 9;
   pdf.setFont('helvetica', 'normal');
   pdf.setFontSize(9);
@@ -35231,7 +35231,7 @@ async function renderDiarySummaryReportToCanvas(){
   ctx.textAlign = 'center';
   ctx.fillStyle = '#000';
   ctx.font = `${bold?'bold':''} ${fsTitle}px ${fontFam}`;
-  ctx.fillText(AppState.settings.businessName || 'AIO POS', pxWidth/2, y);
+  ctx.fillText(AppState.settings.businessName || 'Dukandar', pxWidth/2, y);
   y += fsSubtitle + 6;
   if(AppState.settings.businessAddress || AppState.settings.businessPhone){
     ctx.font = `${fsSmall}px ${fontFam}`;
@@ -35526,7 +35526,7 @@ async function renderStockSaleProfitReportToCanvas(){
     return px;
   };
 
-  const nameFit = fitCenteredLines(AppState.settings.businessName || 'AIO POS', totalW, fsTitle, 'bold');
+  const nameFit = fitCenteredLines(AppState.settings.businessName || 'Dukandar', totalW, fsTitle, 'bold');
   const phoneFit = AppState.settings.businessPhone ? fitCenteredLines(AppState.settings.businessPhone, totalW, fsSmall) : null;
   const titleFit = fitCenteredLines('Daily Stock, Sale & Profit Report', totalW, fsSubtitle, 'bold');
 
@@ -35776,7 +35776,7 @@ function buildTodaySalePdf(orientation){
   let y = marginMM;
   pdf.setTextColor(26, 26, 26); // ---------- سفید صفحے پر ہمیشہ گہرا رنگ ----------
   pdf.setFont('helvetica', 'bold'); pdf.setFontSize(16);
-  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'AIO POS'), pageW / 2, y + 6, {align:'center'});
+  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'Dukandar'), pageW / 2, y + 6, {align:'center'});
   y += 9;
   pdf.setFont('helvetica', 'normal'); pdf.setFontSize(9);
   if(AppState.settings.businessAddress){ pdf.text(stripUnrenderableForPdf(AppState.settings.businessAddress), pageW/2, y, {align:'center'}); y += 5; }
@@ -35920,7 +35920,7 @@ function buildDiarySummaryPdf(orientation){
   let y = marginMM;
   pdf.setTextColor(26, 26, 26); // ---------- سفید صفحے پر ہمیشہ گہرا رنگ ----------
   pdf.setFont('helvetica', 'bold'); pdf.setFontSize(16);
-  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'AIO POS'), pageW / 2, y + 6, {align:'center'});
+  pdf.text(stripUnrenderableForPdf(AppState.settings.businessName || 'Dukandar'), pageW / 2, y + 6, {align:'center'});
   y += 9;
   pdf.setFont('helvetica', 'normal'); pdf.setFontSize(9);
   if(AppState.settings.businessAddress){ pdf.text(stripUnrenderableForPdf(AppState.settings.businessAddress), pageW/2, y, {align:'center'}); y += 5; }
@@ -36281,7 +36281,7 @@ function testPrint(){
   area.innerHTML = `
     <div style="width:${mm}mm; font-family:'Courier New',monospace; padding:6mm; box-sizing:border-box;">
       <div style="text-align:center; font-weight:800; font-size:15px;">✅ TEST PRINT</div>
-      <div style="text-align:center; font-size:11px; margin-top:4px;">AIO POS</div>
+      <div style="text-align:center; font-size:11px; margin-top:4px;">Dukandar</div>
       <div style="border-top:1px dashed #000; margin:8px 0;"></div>
       <div style="font-size:11px;">Date/Time: ${now.toLocaleString()}</div>
       <div style="font-size:11px;">Paper width: ${mm}mm</div>
@@ -36387,9 +36387,9 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   let refreshing = false;
 
   // ---------- AIO910FR005: اس فائل کا ورژن — اپڈیٹ کے بعد پرانا/نیا ورژن دکھانے کے لیے ----------
-  const APP_VERSION = 'AIO#303'; window.APP_UPD_OLD = APP_VERSION;
+  const APP_VERSION = 'DK#001'; window.APP_UPD_OLD = APP_VERSION;
   // ---------- ہر ریلیز پر ایک چھوٹی لائن (انگریزی) — Update complete کارڈ میں دکھتی ہے ----------
-  const UPDATE_NOTE = 'Bill screen: Back button is now at the bottom (with Home), like the other screens';
+  const UPDATE_NOTE = 'Welcome to Dukandar — your own shop app';
   const UPD_KEY = 'aioUpdateFromVersion';
   function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
   function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
@@ -36410,7 +36410,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   // ---------- ری لوڈ کے بعد: اگر ابھی اپڈیٹ ہوئی ہے تو پرانا اور نیا ورژن دکھائیں ----------
   // ---------- پہلے صرف تب کارڈ آتا تھا جب اپڈیٹ ایپ کے چلتے ہوئے آئے؛ ایپ کھلتے ہی سیدھا نیا ورژن لوڈ ہو تو کچھ نہ دکھتا تھا۔
   // اب آخری دیکھا ہوا ورژن ہمیشہ یاد رہتا ہے — ورژن بدلا ہو تو ہر حال میں پرانا → نیا ورژن اور "کیا نیا ہے" دکھے ----------
-  const SEEN_KEY = 'aioPos_lastSeenVersion';
+  const SEEN_KEY = 'dk_lastSeenVersion';
   (function showUpdatedResult(){
     const pending = lsGet(UPD_KEY), seen = lsGet(SEEN_KEY);
     lsDel(UPD_KEY);
@@ -36419,7 +36419,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     let showIt = !!from;
     if(!seen && !from){
       // اس نظام کے بعد پہلی بار: پرانا ورژن معلوم نہیں — پرانا صارف (ڈیٹا موجود) ہو تو نیا ورژن اور تبدیلی پھر بھی دکھائیں
-      try{ showIt = Object.keys(localStorage).some(k => k.indexOf('aioPos_') === 0 && k !== SEEN_KEY); }catch(e){}
+      try{ showIt = Object.keys(localStorage).some(k => k.indexOf('dk_') === 0 && k !== SEEN_KEY); }catch(e){}
     }
     if(!showIt) return;
     const show = () => AppUpd.done(from, APP_VERSION, UPDATE_NOTE);
@@ -36640,7 +36640,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     ov.querySelector('.tbX').onclick = closeAioTour;
     ov.querySelectorAll('[data-l]').forEach(function(b){ b.onclick = function(){ var v = g('aioTourVid'), at = v.currentTime || 0; TL = b.getAttribute('data-l'); setLang(TL); tourDraw(at); }; });
     ov.querySelector('.tDl').onclick = function(){ dlFile('aio-tour-' + TL + '.mp4', 'AIO-POS-How-to-' + (TL === 'ur' ? 'Urdu' : 'English') + '.mp4', g('aioTourMsg')); };
-    ov.querySelector('.tSh').onclick = function(){ shareFile('aio-tour-' + TL + '.mp4', 'AIO-POS-How-to-' + (TL === 'ur' ? 'Urdu' : 'English') + '.mp4', (TL === 'ur' ? 'AIO POS — دکان کا مکمل سافٹ ویئر، استعمال کا پورا طریقہ 🧾📱\n' : 'AIO POS — how to use it, step by step 🧾📱\n') + 'Google Play: ' + PLAY, this, g('aioTourMsg')); };
+    ov.querySelector('.tSh').onclick = function(){ shareFile('aio-tour-' + TL + '.mp4', 'AIO-POS-How-to-' + (TL === 'ur' ? 'Urdu' : 'English') + '.mp4', (TL === 'ur' ? 'Dukandar — دکان کا مکمل سافٹ ویئر، استعمال کا پورا طریقہ 🧾📱\n' : 'Dukandar — how to use it, step by step 🧾📱\n') + 'Google Play: ' + PLAY, this, g('aioTourMsg')); };
     ov.querySelector('#aioTourVid').addEventListener('timeupdate', chPaint);
     return ov;
   }
@@ -36687,7 +36687,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   /* ================= 🎬 57 سیکنڈ کی ویڈیو — ہیلپ ڈیسک والی اصل ویڈیو ================= */
   var V = { lang:'en', blob:{}, busy:false };
   function vName(l){ return 'AIO-POS-' + (l === 'ur' ? 'Urdu' : 'English') + '-57s.mp4'; }
-  function vText(l){ return (l === 'ur' ? 'AIO POS — آپ کی پوری دکان، ایک ایپ میں 🧾📱\n' : 'AIO POS — your whole shop in one app 🧾📱\n') + 'Google Play: ' + PLAY; }
+  function vText(l){ return (l === 'ur' ? 'Dukandar — آپ کی پوری دکان، ایک ایپ میں 🧾📱\n' : 'Dukandar — your whole shop in one app 🧾📱\n') + 'Google Play: ' + PLAY; }
   function vMsg(t){ var m = g('aioVidMsg'); if(m) m.textContent = t; }
   function vidBuild(){
     var ov = g('aioVidOv'); if(ov) return ov;
@@ -36713,7 +36713,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     ov.querySelectorAll('[data-l]').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-l') === V.lang); });
     if(vd.getAttribute('data-l') !== V.lang){ vd.poster = MEDIA + 'aio-' + V.lang + '.jpg'; vd.src = MEDIA + 'aio-pos-' + V.lang + '.mp4'; vd.setAttribute('data-l', V.lang); }
     ov.querySelector('.vSh').textContent = '📤 WhatsApp Share'; ov.querySelector('.vSh').onclick = vShare;
-    vMsg('57 seconds · real AIO POS screens'); ov.style.display = 'flex';
+    vMsg('57 seconds · real Dukandar screens'); ov.style.display = 'flex';
     try{ vd.play().catch(function(){}); }catch(e){}
   };
   window.closeIntroVideo = function(){ var ov = g('aioVidOv'); if(!ov) return; try{ ov.querySelector('video').pause(); }catch(e){} ov.style.display = 'none'; };
@@ -36857,7 +36857,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     const sh = shopInfo(), code = AppState.settings.businessId;
     const tok = JSON.stringify({c: code, p: pin, n: u.name, x: Date.now() + INV_DAYS * 864e5});
     const t = b64e(tok);
-    return `🔗 ${sh.businessName || AppState.settings.businessName || 'Our shop'} — AIO POS\n\nAssalam-o-Alaikum ${u.name}!\nYou are added as ${u.role === 'admin' ? "owner's 2nd phone" : 'staff'}.\n\n🏪 Shop Code: ${code}\n👤 Name: ${u.name}\n${u.mobile ? '📱 Mobile: ' + u.mobile + '\n' : ''}🔑 Your PIN: ${pin}\n\n1️⃣ Install / open the AIO POS app\n2️⃣ On the login screen press «📋 Paste owner's message»\n3️⃣ Paste this whole message — you are connected ✅\n\n(Valid for ${INV_DAYS} days — keep the last line)\n${INV_TAG}${t}.${chk(t)}`;
+    return `🔗 ${sh.businessName || AppState.settings.businessName || 'Our shop'} — Dukandar\n\nAssalam-o-Alaikum ${u.name}!\nYou are added as ${u.role === 'admin' ? "owner's 2nd phone" : 'staff'}.\n\n🏪 Shop Code: ${code}\n👤 Name: ${u.name}\n${u.mobile ? '📱 Mobile: ' + u.mobile + '\n' : ''}🔑 Your PIN: ${pin}\n\n1️⃣ Install / open the Dukandar app\n2️⃣ On the login screen press «📋 Paste owner's message»\n3️⃣ Paste this whole message — you are connected ✅\n\n(Valid for ${INV_DAYS} days — keep the last line)\n${INV_TAG}${t}.${chk(t)}`;
   }
   window.mdInvShow = function(userId){
     const u = usersData.find(x => x.user_id === userId); if(!u) return;
@@ -36875,7 +36875,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   /* ---- مالک کے Staff & Devices کارڈ میں ملازموں کی فہرست ---- */
   window.mdStaffListHtml = function(){
     const L = usersData.filter(u => u.is_active !== false && u.role === 'salesman' || (u.role === 'admin' && myPins()[u.user_id]));
-    return `<button type="button" class="mdBigBtn" style="background:linear-gradient(135deg,#16a34a,#0e7a2c)" onclick="mdInvOpen()">➕ Add staff — paste AIO ID</button>`
+    return `<button type="button" class="mdBigBtn" style="background:linear-gradient(135deg,#16a34a,#0e7a2c)" onclick="mdInvOpen()">➕ Add staff — paste Shop ID</button>`
       + (L.length ? `<div class="settingsSubLabel">Staff (${L.length})</div>` + L.map(u => `<div class="mdStaffRow"><span class="t">${u.role === 'admin' ? '👑' : '🧑‍💼'} ${esc(u.name)}<small>${u.mobile ? '📱 ' + esc(u.mobile) + ' • ' : ''}${myPins()[u.user_id] ? '🔑 PIN <b style="letter-spacing:2px;color:#0e7a2c">' + esc(myPins()[u.user_id]) + '</b>' : '🔑 PIN not known yet'}</small></span>${myPins()[u.user_id] ? `<button type="button" onclick="mdInvShow(${u.user_id})">📨 Message</button>` : ''}<button type="button" onclick="mdInvOpen(${u.user_id})">✏️ PIN</button></div>`).join('') : '');
   };
   const _r = window.renderStaffDevicesCard;
@@ -36901,9 +36901,9 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   function isOwnerDev(){ const s = AppState.settings; return !s.syncJoined && (!AppState.currentRole || AppState.currentRole === 'admin'); }
   function paintUserPins(){ try{ if(!isOwnerDev()) return; const w = document.getElementById('userListWrap'); if(!w) return; const cards = w.querySelectorAll('.userCard');
     usersData.forEach((u, i) => { const c = cards[i], p = myPins()[u.user_id]; if(!c || u.role === 'admin' || c.querySelector('.mdPinTag')) return; const d = document.createElement('div'); d.className = 'mdPinTag'; d.style.cssText = 'font-size:12.5px;font-weight:800;color:#0e7a2c;margin-top:3px'; d.textContent = p ? '🔑 PIN: ' + p : '🔑 PIN: not known yet — press ✏️ Set Custom PIN once'; (c.firstElementChild || c).appendChild(d); });
-    /* ہیلپ ڈیسک #152: User Management میں بھی «➕ Add staff — paste AIO ID» */
+    /* ہیلپ ڈیسک #152: User Management میں بھی «➕ Add staff — paste Shop ID» */
     const tb = document.querySelector('#usersListView .partyToolbar');
-    if(tb && !document.getElementById('mdAddStaffBtn')){ const b = document.createElement('button'); b.id = 'mdAddStaffBtn'; b.type = 'button'; b.textContent = '➕ Add staff — paste AIO ID'; b.style.cssText = 'background:linear-gradient(135deg,#16a34a,#0e7a2c);color:#fff'; b.onclick = () => mdInvOpen(); tb.insertBefore(b, tb.firstChild); const sp = tb.querySelector(':scope > div:empty'); if(sp) sp.remove(); tb.style.flexWrap = 'wrap'; tb.style.gap = '8px'; tb.querySelectorAll(':scope > button').forEach(x => { x.style.minHeight = '46px'; x.style.padding = '10px 18px'; x.style.fontSize = '15px'; }); }
+    if(tb && !document.getElementById('mdAddStaffBtn')){ const b = document.createElement('button'); b.id = 'mdAddStaffBtn'; b.type = 'button'; b.textContent = '➕ Add staff — paste Shop ID'; b.style.cssText = 'background:linear-gradient(135deg,#16a34a,#0e7a2c);color:#fff'; b.onclick = () => mdInvOpen(); tb.insertBefore(b, tb.firstChild); const sp = tb.querySelector(':scope > div:empty'); if(sp) sp.remove(); tb.style.flexWrap = 'wrap'; tb.style.gap = '8px'; tb.querySelectorAll(':scope > button').forEach(x => { x.style.minHeight = '46px'; x.style.padding = '10px 18px'; x.style.fontSize = '15px'; }); }
   }catch(e){} }
   /* ہیلپ ڈیسک #152: «✏️ Set Custom PIN» سے بدلا PIN بھی مالک کو یاد اور کلاؤڈ میں (تالا لگا) */
   const _scp = window.setCustomUserPin;
@@ -36970,7 +36970,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
 </script>
 
 <!-- ===== AIO0911MO193 / AIODR0911MO155 (مالک کا حکم، ہیلپ ڈیسک #193): ملازم کا فون جوڑنا بالکل سادہ —
-     ہر فون اپنا اکاؤنٹ (نام، موبائل، Gmail) بنا کر پکی «AIO ID» (AIO48213) لیتا ہے؛ ملازم یہ ID مالک کو بتاتا ہے؛
+     ہر فون اپنا اکاؤنٹ (نام، موبائل، Gmail) بنا کر پکی «Shop ID» (AIO48213) لیتا ہے؛ ملازم یہ ID مالک کو بتاتا ہے؛
      مالک «➕ Add a staff phone» میں صرف ID لکھتا ہے (نام / موبائل خود، PIN خود)؛ ملازم کا فون خود دیکھتا ہے کہ کسی دکان نے
      شامل کیا اور ایک دبانے سے جڑ جاتا ہے (کوئی کوڈ / پیغام / وقت کی حد نہیں)۔ سرور: aio-pos-verify `/aioid` (reg / me / look / invite / done / del) ===== -->
 <div class="modalOverlay" id="aioIdModal" style="z-index:100070;" onclick="if(event.target===this && window._aioIdCanClose) this.classList.remove('show')">
@@ -36990,7 +36990,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
 .ivAio{display:flex;gap:6px;align-items:stretch}.ivAio input{flex:1;text-transform:uppercase;letter-spacing:2px;font-weight:900;text-align:center;direction:ltr}
 .ivAio button{border:0;border-radius:12px;padding:0 14px;font-weight:900;background:#0e7a2c;color:#fff;cursor:pointer;font-family:inherit}
 .ivAioOk{font-size:13px;font-weight:800;margin:4px 0 2px;min-height:16px}
-/* AIO0911MO193 (مالک کا حکم): پرانے راستے لاگ اِن صفحے سے ہٹائے — صرف AIO ID */
+/* AIO0911MO193 (مالک کا حکم): پرانے راستے لاگ اِن صفحے سے ہٹائے — صرف Shop ID */
 #loginInvBtn,#loginJoinShopBtn{display:none !important}
 #aioIdCard.on{background:#dcfce7;border-color:#22c55e;color:#14532d;font-size:13.5px;font-weight:800}
 #aioIdCard .shopNm{font-size:19px;font-weight:900;color:#065f46;margin:2px 0}
@@ -37034,22 +37034,22 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   window.aioIdClose = shut;
   function toast(t){ try{ showNavToast(t); }catch(e){ try{ alert(t); }catch(_){} } }
   window.aioIdCopy = function(){ const id = me().id || ''; try{ navigator.clipboard.writeText(id).then(() => toast('📋 ' + id + ' copied'), () => prompt('Copy', id)); }catch(e){ prompt('Copy', id); } };
-  window.aioIdShare = function(){ const id = me().id || '', t = 'My AIO POS ID: ' + id + '\nPlease add me as staff (Staff & Devices → ➕ Add a staff phone → AIO ID).';
+  window.aioIdShare = function(){ const id = me().id || '', t = 'My Dukandar ID: ' + id + '\nPlease add me as staff (Staff & Devices → ➕ Add a staff phone → Shop ID).';
     try{ if(navigator.share){ navigator.share({text: t}).catch(() => {}); return; } }catch(e){} window.open('https://wa.me/?text=' + encodeURIComponent(t), '_blank'); };
 
-  /* ---- 1) اکاؤنٹ بنائیں: نام، موبائل، Gmail → AIO ID ---- */
+  /* ---- 1) اکاؤنٹ بنائیں: نام، موبائل، Gmail → Shop ID ---- */
   window.aioIdRegOpen = function(){
     const m = me(), s = (typeof AppState !== 'undefined' && AppState.settings) || {}, off = navigator.onLine === false;
-    box(`<h3>🆔 Create your AIO ID</h3>
-      <div class="aiH">One time only — needed to use AIO POS. Choose your Gmail, write your name and mobile.</div>
+    box(`<h3>🆔 Create your Shop ID</h3>
+      <div class="aiH">One time only — needed to use Dukandar. Choose your Gmail, write your name and mobile.</div>
       <label class="mdLbl">✉️ Gmail</label>
       <div id="aiGBtn" style="display:flex;justify-content:center;min-height:44px;margin-bottom:6px"></div>
       <input id="aiMail" class="mdInput" type="email" maxlength="80" value="${E(m.gmail || '')}" placeholder="…or type: name@gmail.com" style="direction:ltr">
       <label class="mdLbl">👤 Your name</label><input id="aiName" class="mdInput" maxlength="60" value="${E(m.name || '')}" placeholder="e.g. Ali Raza">
       <label class="mdLbl">📱 Mobile number</label><input id="aiMob" class="mdInput" inputmode="tel" maxlength="16" value="${E(m.mobile || s.businessPhone || '')}" placeholder="03XXXXXXXXX">
       <div class="aiErr" id="aiErr"></div>
-      <button type="button" class="mdBigBtn" id="aiGo" onclick="aioIdRegGo()">✅ Create my AIO ID</button>
-      <button type="button" onclick="openAioTour()" style="margin-top:8px;background:#ecfdf5;color:#065f46;border:1.5px solid #86efac;border-radius:12px;padding:10px;font-weight:800;width:100%">🧭 Take a Tour — see AIO POS first</button>
+      <button type="button" class="mdBigBtn" id="aiGo" onclick="aioIdRegGo()">✅ Create my Shop ID</button>
+      <button type="button" onclick="openAioTour()" style="margin-top:8px;background:#ecfdf5;color:#065f46;border:1.5px solid #86efac;border-radius:12px;padding:10px;font-weight:800;width:100%">🧭 Take a Tour — see Dukandar first</button>
       ${off ? `<button type="button" class="mdBigBtn ghost" style="background:#fff;color:#64748b;box-shadow:none;border:1.5px solid #cbd5e1" onclick="aioIdLater()">📶 No internet — continue for now</button>` : ''}`, false);
     aioGsiBtn();
   };
@@ -37093,29 +37093,29 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
       if(!r || !r.ok || !r.id){ b.disabled = false; return err(r && r.reason === 'missing' ? 'Please check name, mobile and Gmail' : 'Could not create — try again'); }
       const m = me(); Object.assign(m, {id: r.id, name, mobile: '0' + mobile.slice(-10), gmail}); save(m);
       aioIdChoose(); paintCard(); poll();
-    }catch(e){ b.disabled = false; err(navigator.onLine === false ? '📶 No internet — turn on data / Wi-Fi and press again' : '⚠️ Could not reach the server — press «Create my AIO ID» again'); }
+    }catch(e){ b.disabled = false; err(navigator.onLine === false ? '📶 No internet — turn on data / Wi-Fi and press again' : '⚠️ Could not reach the server — press «Create my Shop ID» again'); }
   };
   window.aioIdChoose = function(){
     const m = me();
-    box(`<h3>✅ Your AIO ID is ready</h3><div class="aioIdBig">${E(m.id)}</div>
-      <div class="aiH" style="text-align:center">How will you use AIO POS?</div>
+    box(`<h3>✅ Your Shop ID is ready</h3><div class="aioIdBig">${E(m.id)}</div>
+      <div class="aiH" style="text-align:center">How will you use Dukandar?</div>
       <button type="button" class="mdBigBtn" onclick="aioIdMode('solo')">👤 Only me — this is my own phone / shop<br><small style="font-weight:700;opacity:.85">Tap and enter the app</small></button>
       <button type="button" class="mdBigBtn" style="background:linear-gradient(180deg,#22c55e,#15803d)" onclick="aioIdMode('staff')">🏪 I work in a shop — connect to my owner<br><small style="font-weight:700;opacity:.85">Send this ID to your shop owner</small></button>`, false);
   };
   window.aioIdMode = function(md){ const m = me(); m.mode = md; save(m); paintCard(); if(md === 'staff'){ aioIdShow(); try{ aioIdShare(); }catch(e){} } else { shut(); toast('✅ Welcome — tap Enter'); } };
   window.aioIdShow = function(){
     const m = me(); if(!m.id) return aioIdRegOpen();
-    box(`<h3>✅ Your AIO ID</h3><div class="aioIdBig">${E(m.id)}</div>
+    box(`<h3>✅ Your Shop ID</h3><div class="aioIdBig">${E(m.id)}</div>
       <div class="aiH">👤 ${E(m.name)} • 📱 ${E(m.mobile)}<br>Working in a shop? <b>Tell this ID to your shop owner.</b> When they add you, this phone connects by itself — no code, no message.</div>
       <div class="mdRow2"><button type="button" class="mdBigBtn" onclick="aioIdCopy()">📋 Copy</button><button type="button" class="mdBigBtn" style="background:linear-gradient(180deg,#22c55e,#15803d)" onclick="aioIdShare()">📤 Send</button></div>
       <button type="button" class="mdBigBtn ghost" style="background:#fff;color:#0e7a2c;box-shadow:none;border:1.5px solid #0e7a2c" onclick="aioIdClose()">OK</button>
-      <div style="text-align:center;margin-top:8px"><a href="#" style="font-size:12px;color:#94a3b8" onclick="event.preventDefault();aioIdDelete()">🗑️ Delete my AIO ID / account</a></div>`, true);
+      <div style="text-align:center;margin-top:8px"><a href="#" style="font-size:12px;color:#94a3b8" onclick="event.preventDefault();aioIdDelete()">🗑️ Delete my Shop ID / account</a></div>`, true);
   };
   window.aioIdDelete = async function(){
     const m = me(); if(!m.id) return;
-    if(!confirm('Delete your AIO ID ' + m.id + ' and its name / mobile / Gmail from our server?\n\nYour shop data on this phone is NOT deleted.')) return;
+    if(!confirm('Delete your Shop ID ' + m.id + ' and its name / mobile / Gmail from our server?\n\nYour shop data on this phone is NOT deleted.')) return;
     try{ const r = await call({op:'del', id: m.id, dev: dev()}); if(!r || !r.ok){ alert('Could not delete — check internet and try again'); return; } }catch(e){ alert('📶 No internet'); return; }
-    save({dev: m.dev}); shut(); paintCard(); toast('🗑️ AIO ID deleted');
+    save({dev: m.dev}); shut(); paintCard(); toast('🗑️ Shop ID deleted');
   };
 
   /* ---- 2) لاگ اِن صفحے پر اپنی ID + خودکار جڑنا ---- */
@@ -37133,9 +37133,9 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
       }
       c.className = '';
       if(c.previousElementSibling !== en) en.insertAdjacentElement('afterend', c);
-      if(!m.id){ c.innerHTML = `<div class="row" style="margin:0"><button type="button" onclick="aioIdRegOpen()">🆔 Create my AIO ID</button></div>`; return; }
+      if(!m.id){ c.innerHTML = `<div class="row" style="margin:0"><button type="button" onclick="aioIdRegOpen()">🆔 Create my Shop ID</button></div>`; return; }
       if(m.mode !== 'staff'){ c.className = 'mini'; c.innerHTML = `🆔 Your ID: <b class="id">${E(m.id)}</b> <a href="#" onclick="event.preventDefault();aioIdMode('staff')">🏪 Work in a shop?</a>`; return; }
-      c.innerHTML = `🆔 Your AIO ID: <b class="id">${E(m.id)}</b>
+      c.innerHTML = `🆔 Your Shop ID: <b class="id">${E(m.id)}</b>
         <div class="row"><button type="button" onclick="aioIdCopy()">📋 Copy</button><button type="button" class="g" onclick="aioIdShare()">📤 Send to owner</button></div>
         <div class="st" id="aioIdSt">⏳ Give this ID to your shop owner — this phone connects by itself when they add you</div>`;
     }catch(e){}
@@ -37223,27 +37223,27 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     }catch(e){}
   }, 1500));
 
-  /* AIO0911MO194 (مالک کا حکم): User Management کا «+ Add New User» — ملٹی ڈیوائس چالو ہو تو وہی AIO ID والا فارم (ID پیسٹ، نام / موبائل خود، PIN، کردار)؛ ورنہ پرانا ڈبہ + اشارہ */
+  /* AIO0911MO194 (مالک کا حکم): User Management کا «+ Add New User» — ملٹی ڈیوائس چالو ہو تو وہی Shop ID والا فارم (ID پیسٹ، نام / موبائل خود، PIN، کردار)؛ ورنہ پرانا ڈبہ + اشارہ */
   try{
     const _nu = window.openNewUserModal;
     if(typeof _nu === 'function') window.openNewUserModal = function(){
       try{ if(typeof aioMultiOn === 'function' && aioMultiOn()){ const bx = document.getElementById('uaAioBox'), i = document.getElementById('uaAioIn'); if(bx){ bx.scrollIntoView({behavior:'smooth', block:'start'}); if(i) setTimeout(() => i.focus(), 350); bx.style.boxShadow = '0 0 0 4px #fde047'; setTimeout(() => bx.style.boxShadow = '', 1600); return; } } }catch(e){}
       const r = _nu.apply(this, arguments);
       try{ const bx = document.querySelector('#newUserModal .modalBox'); if(bx && !document.getElementById('nuAioHint')){ const d = document.createElement('div'); d.id = 'nuAioHint'; d.style.cssText = 'font-size:12.5px;color:#0e7a2c;background:#ecfdf5;border:1px dashed #10b981;border-radius:10px;padding:8px 10px;margin:0 0 10px;line-height:1.5';
-        d.innerHTML = '🆔 To connect a staff <b>phone</b> with their AIO ID, first tap <b>📲 Turn on Multi-Device</b> on the Users page — then paste their AIO ID in the green box.'; const h = bx.querySelector('h3'); (h || bx.firstChild).insertAdjacentElement('afterend', d); } }catch(e){}
+        d.innerHTML = '🆔 To connect a staff <b>phone</b> with their Shop ID, first tap <b>📲 Turn on Multi-Device</b> on the Users page — then paste their Shop ID in the green box.'; const h = bx.querySelector('h3'); (h || bx.firstChild).insertAdjacentElement('afterend', d); } }catch(e){}
       return r;
     };
   }catch(e){}
-  /* ---- 3) مالک: «➕ Add a staff phone» میں صرف AIO ID ---- */
+  /* ---- 3) مالک: «➕ Add a staff phone» میں صرف Shop ID ---- */
   const _open = window.mdInvOpen;
   if(typeof _open === 'function') window.mdInvOpen = async function(userId){
     const r = await _open.apply(this, arguments);
     try{
       window._ivAioId = '';
       const bx = document.getElementById('mdInvBox'); if(!bx || userId) return r;
-      const hint = bx.querySelector('.settingsHint'); if(hint) hint.innerHTML = 'Ask your staff for their <b>AIO ID</b> (on their login screen) and write it here — their name and mobile fill in, and <b>their phone connects by itself</b>. No message needed.';
+      const hint = bx.querySelector('.settingsHint'); if(hint) hint.innerHTML = 'Ask your staff for their <b>Shop ID</b> (on their login screen) and write it here — their name and mobile fill in, and <b>their phone connects by itself</b>. No message needed.';
       const d = document.createElement('div');
-      d.innerHTML = `<label class="mdLbl">🆔 Staff's AIO ID</label><div class="ivAio"><input id="ivAioId" class="mdInput" maxlength="10" placeholder="AIO12345" oninput="aioIvFind(true)"><button type="button" onclick="aioIvPaste()">📋 Paste</button></div><div class="ivAioOk" id="ivAioOk"></div>`;
+      d.innerHTML = `<label class="mdLbl">🆔 Staff's Shop ID</label><div class="ivAio"><input id="ivAioId" class="mdInput" maxlength="10" placeholder="AIO12345" oninput="aioIvFind(true)"><button type="button" onclick="aioIvPaste()">📋 Paste</button></div><div class="ivAioOk" id="ivAioOk"></div>`;
       const code = bx.querySelector('.ivCode'); (code || hint).insertAdjacentElement('afterend', d);
       setTimeout(() => { const i = document.getElementById('ivAioId'); if(i) i.focus(); }, 200);
     }catch(e){}
@@ -37285,13 +37285,13 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
         const x = await call({op:'invite', id, by: dev(), biz: AppState.settings.businessId, pin, uname: nm, role, shop: sh.businessName || AppState.settings.businessName || ''});
         const okEl = document.getElementById('ivOkTxt');
         if(x && x.ok){ if(okEl){ okEl.innerHTML = `✅ ${E(nm)} is added. <b>Their phone (${E(id)}) will connect by itself</b> — they just tap «Connect». PIN: <b>${E(pin)}</b> (they can change it later).`; } toast('📲 ' + nm + "'s phone will connect by itself"); }
-        else if(okEl){ okEl.insertAdjacentHTML('beforeend', '<br><span style="color:#b45309">⚠️ Could not reach the AIO ID server — send the message below instead.</span>'); }
+        else if(okEl){ okEl.insertAdjacentHTML('beforeend', '<br><span style="color:#b45309">⚠️ Could not reach the Shop ID server — send the message below instead.</span>'); }
       }
     }catch(e){}
     return r;
   };
 
-  /* ---- 3b) AIO0911MO195 (مالک کا حکم): 👤 User Management میں سب سے اوپر چھوٹا ڈبہ — ملازم کی بھیجی AIO ID پیسٹ → نام / Gmail / موبائل / PIN سامنے → ✅ Save ---- */
+  /* ---- 3b) AIO0911MO195 (مالک کا حکم): 👤 User Management میں سب سے اوپر چھوٹا ڈبہ — ملازم کی بھیجی Shop ID پیسٹ → نام / Gmail / موبائل / PIN سامنے → ✅ Save ---- */
   function uaPinGen(){ const used = new Set(Object.values((AppState.settings && AppState.settings.staffPins) || {}).map(String)); for(let t = 0; t < 60; t++){ const p = String(1000 + Math.floor(Math.random() * 9000)); if(!/^(\d)\1{3}$/.test(p) && p !== '1234' && !used.has(p)) return p; } return String(1000 + Math.floor(Math.random() * 9000)); }
   function uaOwner(){ const s = AppState.settings || {}; return !s.syncJoined && (!AppState.currentRole || AppState.currentRole === 'admin'); }
   function uaBoxPaint(){
@@ -37303,10 +37303,10 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
       if(bx.dataset.on === String(aioMultiOn())) return;
       bx.dataset.on = String(aioMultiOn());
       bx.innerHTML = aioMultiOn()
-        ? `<div class="uaT">🆔 Add staff — paste the AIO ID they sent you</div>
+        ? `<div class="uaT">🆔 Add staff — paste the Shop ID they sent you</div>
            <div class="uaRow"><input id="uaAioIn" maxlength="12" placeholder="AIO12345" autocomplete="off" oninput="uaAioFind(true)"><button type="button" onclick="uaAioPaste()">📋 Paste</button></div>
            <div id="uaAioRes"></div>`
-        : `<div class="uaT">🆔 Add staff by AIO ID</div><div class="uaH">First tap <b>📲 Turn on Multi-Device</b> above — then paste your staff's AIO ID here.</div>`;
+        : `<div class="uaT">🆔 Add staff by Shop ID</div><div class="uaH">First tap <b>📲 Turn on Multi-Device</b> above — then paste your staff's Shop ID here.</div>`;
     }catch(e){}
   }
   window.uaAioPaste = async function(){ const i = document.getElementById('uaAioIn'); try{ const t = await navigator.clipboard.readText(); if(t){ i.value = t.trim(); return uaAioFind(); } }catch(e){} i.focus(); const r = document.getElementById('uaAioRes'); if(r) r.innerHTML = '<div class="uaH">Long-press the box and choose «Paste»</div>'; };
@@ -37322,7 +37322,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     if(!r || !r.ok){ res.innerHTML = `<div class="uaErr">${r && r.reason === 'no_id' ? '❌ No phone has this ID — check it again' : r && r.reason === 'wait' ? 'Too many tries — wait a while' : 'Not found — try again'}</div>`; return; }
     const pin = uaPinGen();
     res.innerHTML = `<div class="uaCard" data-id="${E(id)}">
-      <div class="uaL"><span>🆔 AIO ID</span><b style="letter-spacing:2px">${E(id)}</b></div>
+      <div class="uaL"><span>🆔 Shop ID</span><b style="letter-spacing:2px">${E(id)}</b></div>
       <div class="uaL"><span>👤 Name</span><input id="uaNm" maxlength="40" value="${E(r.name || '')}"></div>
       <div class="uaL"><span>✉️ Gmail</span><b style="direction:ltr">${E(r.gmail || '—')}</b></div>
       <div class="uaL"><span>📱 Mobile</span><b style="direction:ltr">${E(r.mobile || '—')}</b></div>
@@ -37374,12 +37374,12 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
     #usersListView #mdAddStaffBtn{display:none !important}
     @media (min-width:700px){#uaAioBox{max-width:620px}}`; document.head.appendChild(st); }
 
-  /* ---- 4) Staff & Devices میں اپنی AIO ID ---- */
+  /* ---- 4) Staff & Devices میں اپنی Shop ID ---- */
   const _rsd = window.renderStaffDevicesCard;
   if(typeof _rsd === 'function') window.renderStaffDevicesCard = function(){
     const r = _rsd.apply(this, arguments);
     try{ const el = document.getElementById('staffDevicesCard'), m = me(); if(el && !el.querySelector('.aioIdRow')){ const d = document.createElement('div'); d.className = 'mdStaffRow aioIdRow';
-      d.innerHTML = m.id ? `<span class="t">🆔 My AIO ID: <b style="letter-spacing:2px;direction:ltr;display:inline-block">${E(m.id)}</b><small>${E(m.name || '')} • ${E(m.mobile || '')}</small></span><button type="button" onclick="aioIdShow()">📋 Show</button>` : `<span class="t">🆔 No AIO ID yet<small>Needed to connect phones the easy way</small></span><button type="button" onclick="aioIdRegOpen()">➕ Create</button>`;
+      d.innerHTML = m.id ? `<span class="t">🆔 My Shop ID: <b style="letter-spacing:2px;direction:ltr;display:inline-block">${E(m.id)}</b><small>${E(m.name || '')} • ${E(m.mobile || '')}</small></span><button type="button" onclick="aioIdShow()">📋 Show</button>` : `<span class="t">🆔 No Shop ID yet<small>Needed to connect phones the easy way</small></span><button type="button" onclick="aioIdRegOpen()">➕ Create</button>`;
       el.insertBefore(d, el.children[1] || null); } }catch(e){}
     return r;
   };
@@ -37438,7 +37438,7 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
 </script>
 <script>
 /* AIO1111WE203 (مالک کا حکم): ملازم کا سارا نظام ایک جگہ — 👤 Users۔ مالک کے فون پر «👥 Staff & Devices» کارڈ (ملٹی ڈیوائس آن / آف، فون، پیکج، سنک)
-   Settings سے اٹھ کر Users میں: بند ہو تو سب سے اوپر (📲 Turn on)، چالو ہو تو نیچے؛ سب سے اوپر سبز «🆔 Add staff — paste AIO ID»؛ Settings میں صرف «👤 Open Users» کا راستہ۔
+   Settings سے اٹھ کر Users میں: بند ہو تو سب سے اوپر (📲 Turn on)، چالو ہو تو نیچے؛ سب سے اوپر سبز «🆔 Add staff — paste Shop ID»؛ Settings میں صرف «👤 Open Users» کا راستہ۔
    ملازم کے فون (جڑا) پر کارڈ Settings ہی میں (اپنا PIN بدلنا)۔ پرانے «📨 Ready message» بٹن ختم۔ */
 (function(){
   const own = () => { const s = (typeof AppState !== 'undefined' && AppState.settings) || {}; return !s.syncJoined && (!AppState.currentRole || AppState.currentRole === 'admin'); };
@@ -37571,7 +37571,7 @@ window.pbtHubPwOk = async function(p){
 }catch(e){} })();
 </script>
 <style id="aioAct224css">
-/* AIO1811WE224 (مالک کا حکم — کوڈ کا نظام ختم): ایکٹیویشن کی کا خانہ نہیں؛ AIO ID ہر جگہ نمایاں */
+/* AIO1811WE224 (مالک کا حکم — کوڈ کا نظام ختم): ایکٹیویشن کی کا خانہ نہیں؛ Shop ID ہر جگہ نمایاں */
 #loginActKeyBtn,#actKeyModal{display:none !important}
 #subGateAio{margin:12px auto 4px;max-width:320px;background:#ecfeff;border:1.5px solid #0e7490;border-radius:14px;padding:10px 12px;text-align:center;font-weight:800;color:#0f172a}
 #subGateAio b{display:block;font-size:24px;letter-spacing:2px;direction:ltr;color:#0e7490;margin:2px 0 6px}
@@ -37653,8 +37653,8 @@ window.pbtHubPwOk = async function(p){
 @media(max-width:350px){#screen-recovery .rcName{font-size:16px}#screen-recovery .rcPill{font-size:17px;padding:5px 8px}#screen-recovery .rcMet b{font-size:13px}#screen-recovery .rcAfter b{font-size:17px}#screen-recovery .rcAct{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) 36px 36px 36px}#screen-recovery .drSummary>div b{font-size:15px}}
 </style>
 <script id="aioAct224">
-/* AIO1811WE224 (مالک کا حکم): پیکج اب ہیلپ ڈیسک سے اسی AIO ID پر — یہ فون سرور سے خود پوچھتا ہے (کوئی کوڈ / پیغام نہیں)؛
-   سرور: /entclaim kind "a" (AIO ID + اسی فون کی چابی) → چالو / مدت / کل فون → acctApply (پرانا اکاؤنٹ والا راستہ) */
+/* AIO1811WE224 (مالک کا حکم): پیکج اب ہیلپ ڈیسک سے اسی Shop ID پر — یہ فون سرور سے خود پوچھتا ہے (کوئی کوڈ / پیغام نہیں)؛
+   سرور: /entclaim kind "a" (Shop ID + اسی فون کی چابی) → چالو / مدت / کل فون → acctApply (پرانا اکاؤنٹ والا راستہ) */
 (function(){
   if(typeof STORAGE_PREFIX === 'undefined' || STORAGE_PREFIX === 'aioDr_') return;   /* صرف AIO (Direct کا اپنا نظام) */
   function aio(){ try{ return JSON.parse(localStorage.getItem(STORAGE_PREFIX + 'aioId') || 'null') || {}; }catch(e){ return {}; } }
@@ -37669,7 +37669,7 @@ window.pbtHubPwOk = async function(p){
       if(r && r.ok){
         const was = !!(a && a.key === r.key && (a.life || (a.exp || 0) > Date.now())), newer = !a || a.key !== r.key || (r.exp || 0) > (a.exp || 0) || (!!r.life && !a.life);
         acctApply(r, true);
-        if(r.active && newer && !was){ try{ alert('✅ Your AIO POS package is now active' + (r.life ? ' — Lifetime.' : ' until ' + formatDateDMY(s.subscriptionExpiry) + '.') + '\nTotal phones: ' + (r.devices || 1) + '\nAIO ID: ' + m.id); }catch(e){} }
+        if(r.active && newer && !was){ try{ alert('✅ Your Dukandar package is now active' + (r.life ? ' — Lifetime.' : ' until ' + formatDateDMY(s.subscriptionExpiry) + '.') + '\nTotal phones: ' + (r.devices || 1) + '\nShop ID: ' + m.id); }catch(e){} }
       } else if(r && r.reason === 'revoked' && a && String(a.key || '').indexOf('a:') === 0){ acctDrop(); }
     }catch(e){}
     busy = false;
@@ -37680,7 +37680,7 @@ window.pbtHubPwOk = async function(p){
       let d = document.getElementById('subGateAio'); const st = document.getElementById('subGateStatus');
       if(!m.id){ if(d) d.remove(); return; }
       if(!d){ d = document.createElement('div'); d.id = 'subGateAio'; if(st) st.insertAdjacentElement('afterend', d); else return; }
-      const h = '🆔 Your AIO ID<b>' + String(m.id).replace(/[^A-Z0-9]/g, '') + '</b><button type="button" onclick="aioIdCopy()">📋 Copy</button>';
+      const h = '🆔 Your Shop ID<b>' + String(m.id).replace(/[^A-Z0-9]/g, '') + '</b><button type="button" onclick="aioIdCopy()">📋 Copy</button>';
       if(d.innerHTML !== h) d.innerHTML = h;
     }catch(e){}
   }
@@ -37971,7 +37971,7 @@ window.pbtHubPwOk = async function(p){
   }
   async function showReceipt(o){
     try{ await document.fonts.ready; }catch(e){}
-    o.shop = AppState.settings.businessName || 'AIO POS'; o.phone = AppState.settings.businessPhone || '';
+    o.shop = AppState.settings.businessName || 'Dukandar'; o.phone = AppState.settings.businessPhone || '';
     const cv = receiptCanvas(o);
     try{ if(typeof appendBrandFooter === 'function') appendBrandFooter(cv); }catch(e){}
     const nm = o.rows.length === 1 ? String(o.rows[0].name || 'Customer').replace(/\s+/g, '_') : o.rows.length + '_customers';
@@ -38134,7 +38134,7 @@ window.pbtHubPwOk = async function(p){
     ctx.fillStyle = '#14532d'; rrp(ctx, mX, y, cW, 56, 10); ctx.fill();
     ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.font = '700 13px ' + FONT;
     ctx.fillText(AppState.settings.businessPhone || '', mX + 14, y + 32);
-    ctx.textAlign = 'right'; ctx.fillText(AppState.settings.businessName || 'AIO POS', mX + cW - 14, y + (AppState.settings.ownerName ? 25 : 32));
+    ctx.textAlign = 'right'; ctx.fillText(AppState.settings.businessName || 'Dukandar', mX + cW - 14, y + (AppState.settings.ownerName ? 25 : 32));
     if(AppState.settings.ownerName){ ctx.font = '500 10.5px ' + FONT; ctx.globalAlpha = .9; ctx.fillText(AppState.settings.ownerName, mX + cW - 14, y + 41); ctx.globalAlpha = 1; }
     return cv;
   }
@@ -38298,7 +38298,7 @@ window.pbtHubPwOk = async function(p){
     d = d || drToday();
     const rows = (paymentsData || []).filter(p => custIn(p) && p.date === d).sort((a, b) => (a.payment_id || 0) - (b.payment_id || 0));
     if(!rows.length){ alert('No recovery entry on ' + nice(d) + ' yet.'); return; }
-    const shop = E(AppState.settings.businessName || 'AIO POS'), ph = E(AppState.settings.businessPhone || '');
+    const shop = E(AppState.settings.businessName || 'Dukandar'), ph = E(AppState.settings.businessPhone || '');
     const tm = p => { try{ const t = new Date(p.created_at); return isNaN(t) ? '' : t.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}); }catch(e){ return ''; } };
     let tOld = 0, tGot = 0, tLeft = 0;
     const body = rows.map((p, i) => {
@@ -38381,7 +38381,7 @@ window.pbtHubPwOk = async function(p){
     const ctx = cv.getContext('2d'); ctx.scale(S, S);
     ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = '#000'; ctx.lineWidth = 2.4; rr(ctx, 6, 6, W - 12, H - 12, 22); ctx.stroke();
-    const shop = (AppState.settings.businessName || 'AIO POS'), ph = AppState.settings.businessPhone || '';
+    const shop = (AppState.settings.businessName || 'Dukandar'), ph = AppState.settings.businessPhone || '';
     let y = P;
     ctx.lineWidth = 1.8; rr(ctx, P, y, tw, 104, 16); ctx.stroke();
     ctx.fillStyle = '#000'; ctx.textAlign = 'left'; ctx.fillText(fitText(ctx, shop, tw * .55, 28, '900', 14), P + 18, y + 44);
@@ -38664,7 +38664,7 @@ window.pbtHubPwOk = async function(p){
     const ctx = cv.getContext('2d'); ctx.scale(S, S);
     ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = '#000'; ctx.lineWidth = 2.4; rr(ctx, 6, 6, W - 12, H - 12, 22); ctx.stroke();
-    const shop = AppState.settings.businessName || 'AIO POS', ph = AppState.settings.businessPhone || '';
+    const shop = AppState.settings.businessName || 'Dukandar', ph = AppState.settings.businessPhone || '';
     let y = P; ctx.lineWidth = 1.8; rr(ctx, P, y, tw, 104, 16); ctx.stroke();
     ctx.fillStyle = '#000'; ctx.textAlign = 'left'; ctx.fillText(fit(ctx, shop, tw * .5, 26, '900', 13), P + 18, y + 40);
     ctx.font = '600 16px ' + F; if(ph) ctx.fillText(ph, P + 18, y + 72);
@@ -38768,7 +38768,7 @@ window.pbtHubPwOk = async function(p){
 @keyframes pbtCgC{to{transform:translateY(110vh) rotate(720deg)}}
 </style>
 <script id="pbtCongratsJs">
-/* pbtCongrats({lang:'en'|'ur', app:'AIO POS', name:'', plan:'3 Months', until:'2027-02-25', life:false, perks:[], help:fn}) */
+/* pbtCongrats({lang:'en'|'ur', app:'Dukandar', name:'', plan:'3 Months', until:'2027-02-25', life:false, perks:[], help:fn}) */
 (function(){
   const E = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   function fmt(d, ur){ try{ const x = new Date(String(d).slice(0, 10) + 'T12:00:00'); if(isNaN(x)) return String(d || ''); return x.toLocaleDateString(ur ? 'en-GB' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); }catch(e){ return String(d || ''); } }
@@ -38804,7 +38804,7 @@ window.pbtHubPwOk = async function(p){
 })();
 </script>
 <!-- PBTLO686 -->
-<script>window.PBTLO_CFG = {logo:'icon-192.png', name:'AIO POS', wrap:[[window,'logout'],[window,'fullLogoutAllAccounts']], btns:'button[onclick="logout()"]', sm:'.sbFoot .logoutBtn'};</script>
+<script>window.PBTLO_CFG = {logo:'icon-192.png', name:'Dukandar', wrap:[[window,'logout'],[window,'fullLogoutAllAccounts']], btns:'button[onclick="logout()"]', sm:'.sbFoot .logoutBtn'};</script>
 <style id="pbtLo686css">
 /* PBT — سب ایپس کا ایک جیسا لاگ آؤٹ (مالک کا حکم، 26 نومبر 2026): گول سرخ پاور بٹن (بغیر ڈبے) + My City Shines والا «Logout / Yes / Cancel» کارڈ، بائیں ہر ایپ کا اپنا لوگو */
 #pbtLo686{position:fixed;inset:0;z-index:2147483600;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(15,23,42,.58);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -39675,7 +39675,7 @@ html body #screen-billhistory:not(#bhA):not(#bhB):not(#bhC):not(#bhD) .billActio
 </style>
 
 <style id="aio2811sa262">
-/* AIO2811SA262 — Home: AIO badge replaced by the shop's own logo slot (light ✏️ edit button), "Online" word removed (shows only when Offline), version number moved under "AIO POS", both video buttons removed, slimmer approval row moved up. Visual only. */
+/* AIO2811SA262 — Home: AIO badge replaced by the shop's own logo slot (light ✏️ edit button), "Online" word removed (shows only when Offline), version number moved under "Dukandar", both video buttons removed, slimmer approval row moved up. Visual only. */
 .shopTbLogo{position:relative; flex:0 0 auto; width:34px; height:34px; border-radius:10px; display:none; align-items:center; justify-content:center; background:rgba(255,255,255,.12); border:1.5px dashed rgba(255,255,255,.45); box-sizing:border-box; cursor:pointer; -webkit-tap-highlight-color:transparent;}
 .shopTbLogo.has{border:none; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,.30), 0 0 0 1.5px rgba(255,255,255,.35);}
 .shopTbLogo img{width:100%; height:100%; object-fit:cover; border-radius:inherit; display:block;}
@@ -39687,7 +39687,7 @@ html body.home-active .shopTbLogoPh{font-size:28px;}
 html body:not(.home-active) .shopTbLogo.has{display:inline-flex;}
 /* Online word removed; only a red Offline badge appears when there is no internet */
 html body #mobileTopbar #connStatusBadge.online{display:none !important;}
-/* version number directly under the "AIO POS" name */
+/* version number directly under the "Dukandar" name */
 html body #mobileTopbar .topVerUnderName{display:block; font-size:9.5px; line-height:1.1; color:rgba(255,255,255,.85); font-weight:700; letter-spacing:.3px; margin:1px 0 2px; align-self:flex-start;}
 @media (max-width:860px){
   /* slimmer approval row, tighter gaps so shortcuts sit higher */
@@ -39926,7 +39926,7 @@ html body #screen-billsettings #barcodeLabelPreviewCanvas{border:1.5px solid var
 #invoicePreviewModal.viewOnly.bhFull .bhBar .bhEdit{background:linear-gradient(180deg,#fff0c2,#f8d56a); border-color:#e3b53a; color:#6d4700;}
 #invoicePreviewModal.viewOnly.bhFull .bhBar .bhDel{background:#fff; border-color:#f0bcbc; color:#b42323;}
 #invoicePreviewModal.viewOnly.bhFull .previewHeader strong::after{content:attr(data-t);}
-/* AIO#303 (ہیلپ ڈیسک #580): بل اسکرین پر Back اوپر سے ہٹ کر سب سے نیچے — دوسری اسکرینوں جیسی سبز پٹی (Back | Home)؛ بیچ میں تیرتی پرانی پٹی چھپی رہے */
+/* DK#001 (ہیلپ ڈیسک #580): بل اسکرین پر Back اوپر سے ہٹ کر سب سے نیچے — دوسری اسکرینوں جیسی سبز پٹی (Back | Home)؛ بیچ میں تیرتی پرانی پٹی چھپی رہے */
 #invoicePreviewModal.viewOnly.bhFull .previewHeader span[onclick="closeInvoicePreview()"]{display:none !important;}
 body:has(#invoicePreviewModal.show.bhFull) #navArrowBar{display:none !important;}
 .bhNav{display:none;}
@@ -39985,7 +39985,7 @@ body:has(#invoicePreviewModal.show.bhFull) #navArrowBar{display:none !important;
   /* AIO2911SU267: desktop / Chromebook top bar (#globalUiZoomBar) in the Home emerald with gold line (was plain white) */
   html body #globalUiZoomBar{background:radial-gradient(120% 160% at 85% 0%, rgba(255,255,255,.14), transparent 55%), linear-gradient(115deg,#04431a 0%,#0b6a25 55%,#15913a 100%) !important;
     border:0 !important; border-bottom:3px solid var(--aioGold,#d9ad35) !important; box-shadow:0 4px 12px rgba(6,78,27,.22) !important; min-height:48px; align-items:center; padding-left:18px;}
-  html body #globalUiZoomBar::before{content:'AIO POS'; color:#fff; font:800 18px Inter,Arial,sans-serif; letter-spacing:.2px; margin-right:auto;}
+  html body #globalUiZoomBar::before{content:'Dukandar'; color:#fff; font:800 18px Inter,Arial,sans-serif; letter-spacing:.2px; margin-right:auto;}
 }
 </style>
 <style id="aioKit267">
@@ -40286,18 +40286,18 @@ html body #screen-dashboard .dashHeader .dashDate{border-bottom-width:1px !impor
   window.addEventListener('load', () => { setTimeout(check, 9000); setInterval(check, 5 * 60 * 1000); });
 })();
 </script>
-<script id="aioHome285">
+<script id="aioHome285" type="text/plain">
 /* 🏠 AIO0212WE285 — الگ گھر (PBT-PLAN، مالک کا حکم 2 دسمبر 2026): AIO کا نیا پتہ https://pbt-aio-pos.pages.dev/ — MCS (MCS0212WE734–736) والا آزمودہ پل:
-   پرانا پتہ صرف اپنی aioPos_ کلیدیں + IndexedDB aioPos_store_v1 / aioPos_sync_v1 / aiopos_images_v1 → gzip + AES-GCM (چابی صرف لنک کے #) → AIO worker /xfer →
+   پرانا پتہ صرف اپنی dk_ کلیدیں + IndexedDB dk_store_v1 / dk_sync_v1 / aiopos_images_v1 → gzip + AES-GCM (چابی صرف لنک کے #) → AIO worker /xfer →
    نیا پتہ لگا کر گنتی ملاتا ہے → ok؛ پرانا ڈیٹا کبھی نہیں مٹتا؛ AIO Direct (aioDr_) کبھی نہیں۔ ابھی صرف ہاتھ سے ?movehome=1؛ نئی AAB کا گھر نیا پتہ، پہلی بار خود پل؛
    پرانی پلے اسٹور ایپ (TWA) کبھی خود نئے پتے پر نہیں۔ */
 
 (function(){
   'use strict';
   var NEW = 'https://pbt-aio-pos.pages.dev/', API = 'https://aio-pos-verify.pbtcodelabs.workers.dev/xfer';
-  var DBS = ['aioPos_store_v1', 'aioPos_sync_v1', 'aiopos_images_v1'];
+  var DBS = ['dk_store_v1', 'dk_sync_v1', 'dk_images_v1'];
   var isNew = location.hostname === 'pbt-aio-pos.pages.dev';
-  var LSRX = /^aioPos_/, CHUNK = 1200000;   /* صرف AIO کی کلیدیں — AIO Direct (aioDr_) / باقی ایپس کی کبھی نہیں */
+  var LSRX = /^dk_/, CHUNK = 1200000;   /* صرف AIO کی کلیدیں — AIO Direct (aioDr_) / باقی ایپس کی کبھی نہیں */
   function ov(t, p){
     var o = document.getElementById('mh731');
     if(!o){ o = document.createElement('div'); o.id = 'mh731'; o.setAttribute('data-x', '1');
@@ -40437,13 +40437,13 @@ html body #screen-dashboard .dashHeader .dashDate{border-bottom-width:1px !impor
 .pbtRateWrap{text-align:center}
 .pbtRate:active{transform:scale(.97)}
 </style>
-<script id="aioRate288">
+<script id="aioRate288" type="text/plain">
 /* ⭐ aioRate288 (مالک کا حکم، 3 دسمبر 2026 — گوگل پلے کی ریٹنگ کی ترغیب، گوگل کے اصولوں کے مطابق):
    ہوم پر ہمیشہ ایک چھوٹا «⭐ Rate us on Google Play» بٹن؛ ایپ 3 الگ دن کھولنے کے بعد اسی جگہ ایک لائن کی پٹی (آئیکن + «اپنی رائے دیں» + بٹن + ✕)؛
    ✕ = 14 دن بعد دوبارہ، «Rate» دبانے کے بعد پٹی کبھی نہیں (چھوٹا بٹن رہتا ہے)۔ کوئی «پسند ہے؟» سوال / فلٹر نہیں، کوئی انعام نہیں، «5 ستارے» نہیں — سب کو ایک ہی بٹن سیدھا پلے اسٹور۔ */
 (function(){
   'use strict';
-  var C = { id:'aioRate288', key:'aioPos_rate_v1', pkg:'com.pbtcodelabs.aiopos', icon:'icon-192.png', anchor:function(){ return document.getElementById('homeIconGrid'); }, after:false, t1:'Your feedback ⭐', t2:'Share it on Google Play — it helps other shops find AIO POS', btn:'Rate', mini:'Rate AIO POS on Google Play' };
+  var C = { id:'aioRate288', key:'dk_rate_v1', pkg:'com.pbtcodelabs.aiopos', icon:'icon-192.png', anchor:function(){ return document.getElementById('homeIconGrid'); }, after:false, t1:'Your feedback ⭐', t2:'Share it on Google Play — it helps other shops find Dukandar', btn:'Rate', mini:'Rate Dukandar on Google Play' };
   var PURL = 'https://play.google.com/store/apps/details?id=' + C.pkg;
   var PLAY = '<svg viewBox="0 0 24 26" aria-hidden="true"><path d="M1.2 0.6 13.4 12.8 1.2 25.1C.8 24.8.6 24.3.6 23.7V2C.6 1.4.8.9 1.2.6z" fill="#00a0ff"/><path d="M17.5 16.9 13.4 12.8 17.5 8.7 22.4 11.5C23.8 12.3 23.8 13.4 22.4 14.2z" fill="#ffc800"/><path d="M17.5 16.9 13.4 12.8 1.2 25.1C1.7 25.6 2.4 25.6 3.2 25.2z" fill="#ff3a44"/><path d="M17.5 8.7 3.2.4C2.4 0 1.7 0 1.2.6L13.4 12.8z" fill="#00d26a"/></svg>';
   function rd(){ try{ return JSON.parse(localStorage.getItem(C.key) || '{}') || {}; }catch(e){ return {}; } }
@@ -40480,14 +40480,14 @@ html body #screen-home #homeNavGrid .navTile .ntNum{position:absolute !important
 html body #screen-home #homeNavGrid .navTile .ntLabel,html body #screen-home #homeNavGrid .navTile .ntLabel[data-l]{font-size:clamp(10.5px,2.95vw,12.5px) !important;line-height:1.2 !important;text-align:center !important;white-space:normal !important;overflow-wrap:break-word !important;word-break:normal !important;max-width:100% !important;padding:0 !important;letter-spacing:-.1px !important}
 html body #screen-home #homeNavGrid .navTile .ntChev{display:none !important}
 </style>
-<script id="aioPlayLink293">
-/* AIO0312TH299 (مالک کا حکم — پلے اسٹور کا پہلا گاہک AIO98598): خریداری کے وقت فون پر AIO ID نہ ہو تو سرور پر پیکج ID سے نہیں جڑتا تھا
-   (اور 83 دن تک دوبارہ تصدیق نہیں ہوتی)۔ اب AIO ID والا فون، جس پر Google Play خریداری ہو، ہر ID پر ایک بار خود دوبارہ تصدیق بھیجتا ہے
-   → سرور `/play_sale` اسی ID کا پیکج (ہیلپ ڈیسک میں نظر)۔ کلید `aioPos_playLink` = ID؛ ناکامی پر 6 گھنٹے بعد پھر۔ صرف AIO (Direct میں Play نہیں)۔ */
+<script id="aioPlayLink293" type="text/plain">
+/* AIO0312TH299 (مالک کا حکم — پلے اسٹور کا پہلا گاہک AIO98598): خریداری کے وقت فون پر Shop ID نہ ہو تو سرور پر پیکج ID سے نہیں جڑتا تھا
+   (اور 83 دن تک دوبارہ تصدیق نہیں ہوتی)۔ اب Shop ID والا فون، جس پر Google Play خریداری ہو، ہر ID پر ایک بار خود دوبارہ تصدیق بھیجتا ہے
+   → سرور `/play_sale` اسی ID کا پیکج (ہیلپ ڈیسک میں نظر)۔ کلید `dk_playLink` = ID؛ ناکامی پر 6 گھنٹے بعد پھر۔ صرف AIO (Direct میں Play نہیں)۔ */
 (function(){
-  if(typeof STORAGE_PREFIX === 'undefined' || STORAGE_PREFIX !== 'aioPos_') return;
-  var K = 'aioPos_playLink', busy = false;
-  function id(){ try{ return (JSON.parse(localStorage.getItem('aioPos_aioId') || 'null') || {}).id || ''; }catch(e){ return ''; } }
+  if(typeof STORAGE_PREFIX === 'undefined' || STORAGE_PREFIX !== 'dk_') return;
+  var K = 'dk_playLink', busy = false;
+  function id(){ try{ return (JSON.parse(localStorage.getItem('dk_aioId') || 'null') || {}).id || ''; }catch(e){ return ''; } }
   async function run(){
     var a = id(); if(!a || busy || !('getDigitalGoodsService' in window)) return;
     var st = {}; try{ st = JSON.parse(localStorage.getItem(K) || '{}') || {}; }catch(e){}
@@ -40509,10 +40509,10 @@ html body #screen-home #homeNavGrid .navTile .ntChev{display:none !important}
 <script id="aioBkGuard294">
 /* 0312TH294 (مالک کا حکم — پلے اسٹور گاہک AIO98598 کا سارا ریکارڈ فون صاف ہونے سے گیا، Drive پر کبھی بیک اپ نہیں بنا تھا):
    (1) ہوم پر پیلی پٹی `#aioBkBar294` جب ریکارڈ ہو اور: کبھی بیک اپ نہیں / 3 دن سے پرانا / Drive بھری (`gdriveFullAt`) — دبانے پر `backupToGoogleDrive()`
-       (Drive بھری ہو تو اندر فون میں فائل)؛ ✕ صرف آج کے لیے (`aioPos_bkbar` / `aioDr_bkbar`)۔
+       (Drive بھری ہو تو اندر فون میں فائل)؛ ✕ صرف آج کے لیے (`dk_bkbar` / `aioDr_bkbar`)۔
    (2) پہلا بل / پروڈکٹ بنتے ہی، Drive نہ جڑی ہو تو «Connect Google Drive Backup?» دوبارہ (پہلی بار کی دعوت «Maybe Later» ہو چکی ہو تب بھی) — پھر ہر 3 دن، جب تک جڑ نہ جائے۔ صرف مالک (admin) کو۔ */
 (function(){
-  var DK = (typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'aioPos_') + 'bkbar';
+  var DK = (typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'dk_') + 'bkbar';
   function today(){ var n = new Date(); return n.getFullYear() + '-' + (n.getMonth() + 1) + '-' + n.getDate(); }
   /* 0312TH (مالک کا حکم): آج ریکارڈ بدلا؟ — دن کی پہلی گنتی `bkday` سے موازنہ */
   function cnt(){ try{ return (invoicesData || []).length * 1e6 + (productsData || []).length * 1e3 + (customersData || []).length; }catch(e){ return 0; } }
@@ -40550,13 +40550,13 @@ html body #screen-home #homeNavGrid .navTile .ntChev{display:none !important}
 })();
 </script>
 <script id="aioBkIntro299">
-/* 0312TH (مالک کا حکم): AIO ID والے مالک کو ایک بار (اندر آنے کے بعد) بیک اپ کی سمجھ — اردو + انگلش، «Google Drive جوڑیں» / «فون میں فائل»؛ کلید `<prefix>bkintro` */
+/* 0312TH (مالک کا حکم): Shop ID والے مالک کو ایک بار (اندر آنے کے بعد) بیک اپ کی سمجھ — اردو + انگلش، «Google Drive جوڑیں» / «فون میں فائل»؛ کلید `<prefix>bkintro` */
 (function(){
-  var K = (typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'aioPos_') + 'bkintro';
+  var K = (typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'dk_') + 'bkintro';
   function show(){
     try{
       if(localStorage.getItem(K)) return;
-      if(!localStorage.getItem((typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'aioPos_') + 'aioId')) return;
+      if(!localStorage.getItem((typeof STORAGE_PREFIX !== 'undefined' ? STORAGE_PREFIX : 'dk_') + 'aioId')) return;
       if(AppState.currentRole !== 'admin' || document.hidden) return;
       var app = document.getElementById('app'); if(!app || app.style.display === 'none') return;
       if(document.querySelector('.modalOverlay.show') || document.getElementById('aioBk299')) return;
