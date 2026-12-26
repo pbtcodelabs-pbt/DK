@@ -3750,7 +3750,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
     <div class="loginLogoBadge">🧾</div>
     <h2 id="loginHeading" style="cursor:default; user-select:none;">Dukandar Login</h2>
     <!-- ---------- 🧪 لاگ ان پیج پر بھی ورژن دکھائیں — بغیر لاگ ان کیے تصدیق ہو سکے کہ لیٹسٹ فائل لائیو ہے (Home page والے بیج جیسا ہی نمبر، اپڈیٹ کرتے وقت دونوں جگہ بدلیں) ---------- -->
-    <div id="loginVersionBadge" onclick="devConsoleBadgeTap()" style="cursor:default; user-select:none; -webkit-tap-highlight-color:transparent; font-size:10px; color:var(--muted,#64748b); font-weight:700; letter-spacing:.3px; margin-top:-4px; margin-bottom:6px; opacity:.75;">DK#001</div>
+    <div id="loginVersionBadge" onclick="devConsoleBadgeTap()" style="cursor:default; user-select:none; -webkit-tap-highlight-color:transparent; font-size:10px; color:var(--muted,#64748b); font-weight:700; letter-spacing:.3px; margin-top:-4px; margin-bottom:6px; opacity:.75;">DK#002</div>
 
     <!-- ---------- ہمیشہ نظر آنے والی سبسکرپشن حیثیت — مختصر ایک لائن، Trial/Subscribed دونوں یہاں ---------- -->
     <div id="loginSubStatus" class="trialEndedBadge" style="display:none;"></div>
@@ -3965,7 +3965,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
     <div class="topBrandStack">
       <span class="appNameTag">Dukandar</span>
       <!-- AIO2811SA262: ورژن نمبر اب "Dukandar" نام کے بالکل نیچے -->
-      <span id="topVersionBadge" class="topVerUnderName" onclick="devConsoleBadgeTap()" style="font-size:9px; color:rgba(255,255,255,.85); font-weight:700; letter-spacing:.3px; cursor:default; user-select:none; -webkit-tap-highlight-color:transparent;">DK#001</span>
+      <span id="topVersionBadge" class="topVerUnderName" onclick="devConsoleBadgeTap()" style="font-size:9px; color:rgba(255,255,255,.85); font-weight:700; letter-spacing:.3px; cursor:default; user-select:none; -webkit-tap-highlight-color:transparent;">DK#002</span>
       <span id="mobileBrandText" class="mobileBrand" style="display:inline;">🧾 Dukandar</span>
       <span class="aioTagline">Smart Business... Smart Solution...</span>
     </div>
@@ -6728,7 +6728,7 @@ html body .screen:not(#screen-home):not(#screen-advanceorders):not(#screen-advOr
             <button type="button" onclick="triggerRestoreWithHint('aioBkFileIn295')" style="flex:1; padding:13px 8px; border:2px solid #0e7a2c; border-radius:12px; background:#fff; color:#0e7a2c; font-weight:800; font-size:13.5px;"><span style="display:inline-flex;gap:3px;margin-right:5px"><svg viewBox="0 0 24 20" width="20" height="17" style="vertical-align:-3px"><path d="M1 3.5A1.5 1.5 0 0 1 2.5 2h6l2 2.2h11A1.5 1.5 0 0 1 23 5.7V17a1.5 1.5 0 0 1-1.5 1.5h-19A1.5 1.5 0 0 1 1 17z" fill="#f4b400"/><path d="M1 7h22v10a1.5 1.5 0 0 1-1.5 1.5h-19A1.5 1.5 0 0 1 1 17z" fill="#fbcf3b"/></svg><svg viewBox="0 0 24 24" width="19" height="19" style="vertical-align:-4px"><rect x="1" y="1" width="22" height="22" rx="6" fill="#1a73e8"/><path d="M5 7.5A1.2 1.2 0 0 1 6.2 6.3h4l1.5 1.6h6.1A1.2 1.2 0 0 1 19 9.1v7.7a1.2 1.2 0 0 1-1.2 1.2H6.2A1.2 1.2 0 0 1 5 16.8z" fill="#fff"/></svg></span>Restore from Files / File Manager</button>
           </div>
           <input type="file" id="aioBkFileIn295" accept=".json,application/json" style="display:none" onchange="importBackupData(event); this.value='';">
-          <div style="font-size:12px; color:#92400e; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:8px 10px; margin-top:8px; line-height:1.5;">⏰ <b>Automatic:</b> every day at <b>12 noon</b> and <b>8 pm</b> to Google Drive (once Drive is connected).<br>🛡️ For safety, also take a backup yourself <b>at least once a day</b>.</div>
+          <div style="font-size:12px; color:#92400e; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:8px 10px; margin-top:8px; line-height:1.5;">⏰ <b>Automatic:</b> every day at <b>12 noon</b> and <b>9 pm</b> to Google Drive (once Drive is connected).<br>🛡️ For safety, also take a backup yourself <b>at least once a day</b>.</div>
           <div style="font-size:11.5px; color:var(--muted); margin-top:6px; line-height:1.5;">📁 The file is saved in your phone's <b>Files / File Manager → Downloads</b> (name starts with <b>BK.</b>). Keep a copy on WhatsApp / USB for extra safety.</div>
         </div>
 
@@ -8952,7 +8952,7 @@ function hideThinProgress(){
 // (نوٹ: یہ حقیقی پس منظر ٹائمر نہیں — ویب ایپ فون بند ہونے پر خود سے نہیں چل سکتی؛
 // اصل عمل درآمد یہی ہے کہ جب بھی صارف ایپ کھولے، اس وقت چیک ہو جاتا ہے) ---------- -->
 function checkAndRunScheduledAutoBackups(){
-  /* AIO1011TU202 (ہیلپ ڈیسک #210، مالک کا فیصلہ): خودکار ڈرائیو بیک اپ دن میں دو بار — دوپہر 12 بجے اور رات 8 بجے؛
+  /* AIO1011TU202 (ہیلپ ڈیسک #210، مالک کا فیصلہ): خودکار ڈرائیو بیک اپ دن میں دو بار — دوپہر 12 بجے اور رات 9 بجے (DK#002)؛
      ایپ اس وقت بند ہو تو اگلی بار کھلنے پر (ایک ہی وقت میں دو باریاں رہ گئی ہوں تو ایک ہی بیک اپ)؛ ایپ کھلی رہے تو ہر منٹ دیکھتا ہے */
   window._aioAutoBkArmed = true;
   if(!AppState.settings.gdriveAccountEmail) return; // ---------- Google Drive ابھی جڑا نہیں، خاموش بیک اپ ممکن نہیں ----------
@@ -8961,7 +8961,7 @@ function checkAndRunScheduledAutoBackups(){
   const hour = now.getHours();
   let due = false;
   if(hour >= 12 && AppState.settings.lastAutoBackupNoonDate !== todayStr){ AppState.settings.lastAutoBackupNoonDate = todayStr; due = true; }
-  if(hour >= 20 && AppState.settings.lastAutoBackupEveningDate !== todayStr){ AppState.settings.lastAutoBackupEveningDate = todayStr; due = true; }
+  if(hour >= 21 && AppState.settings.lastAutoBackupEveningDate !== todayStr){ AppState.settings.lastAutoBackupEveningDate = todayStr; due = true; }
   if(!due) return;
   persistAllData();
   setTimeout(() => silentAutoBackupToGoogleDrive(), 1200);
@@ -36387,9 +36387,9 @@ try{ storeHydrate(); }catch(e){ _storeHydrating = false; }
   let refreshing = false;
 
   // ---------- AIO910FR005: اس فائل کا ورژن — اپڈیٹ کے بعد پرانا/نیا ورژن دکھانے کے لیے ----------
-  const APP_VERSION = 'DK#001'; window.APP_UPD_OLD = APP_VERSION;
+  const APP_VERSION = 'DK#002'; window.APP_UPD_OLD = APP_VERSION;
   // ---------- ہر ریلیز پر ایک چھوٹی لائن (انگریزی) — Update complete کارڈ میں دکھتی ہے ----------
-  const UPDATE_NOTE = 'Welcome to Dukandar — your own shop app';
+  const UPDATE_NOTE = 'Auto backup now runs at 12 noon and 9 pm';
   const UPD_KEY = 'aioUpdateFromVersion';
   function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
   function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
@@ -40568,8 +40568,8 @@ html body #screen-home #homeNavGrid .navTile .ntChev{display:none !important}
     d.innerHTML = '<div style="background:#fff;border-radius:18px;max-width:390px;width:100%;max-height:92vh;overflow:auto;padding:18px 16px;box-shadow:0 20px 60px rgba(0,0,0,.4);color:#0f172a">'
       + '<div style="font-size:20px;font-weight:900;color:#b45309;margin-bottom:6px">⚠️ Keep your records safe</div>'
       + '<div style="font-size:14px;line-height:1.6">All your records are saved <b>only on this phone</b>. If the phone is lost or damaged, or the app / Chrome data is cleared, your records can be lost.<br>'
-      + 'The app backs up <b>automatically every day at 12 noon and 8 pm</b> to <b>your Google Drive</b> — once you connect it.</div>'
-      + '<div dir="rtl" style="font-family:\'Jameel Noori Nastaleeq\',\'Noto Nastaliq Urdu\',serif;font-size:17px;line-height:2;background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:6px 10px;margin:10px 0">آپ کا سارا ریکارڈ <b>صرف اسی فون</b> میں ہوتا ہے۔ فون گم یا خراب ہو جائے، یا ایپ / کروم صاف ہو جائے تو ریکارڈ جا سکتا ہے۔ ایپ روز <b>دوپہر 12 اور رات 8 بجے</b> خود Google Drive پر بیک اپ لیتی ہے — بس ایک بار Drive جوڑ دیں۔ احتیاطاً روز ایک بار خود بھی بیک اپ لیں۔</div>'
+      + 'The app backs up <b>automatically every day at 12 noon and 9 pm</b> to <b>your Google Drive</b> — once you connect it.</div>'
+      + '<div dir="rtl" style="font-family:\'Jameel Noori Nastaleeq\',\'Noto Nastaliq Urdu\',serif;font-size:17px;line-height:2;background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:6px 10px;margin:10px 0">آپ کا سارا ریکارڈ <b>صرف اسی فون</b> میں ہوتا ہے۔ فون گم یا خراب ہو جائے، یا ایپ / کروم صاف ہو جائے تو ریکارڈ جا سکتا ہے۔ ایپ روز <b>دوپہر 12 اور رات 9 بجے</b> خود Google Drive پر بیک اپ لیتی ہے — بس ایک بار Drive جوڑ دیں۔ احتیاطاً روز ایک بار خود بھی بیک اپ لیں۔</div>'
       + '<div style="display:flex;flex-direction:column;gap:8px">'
       + (drive ? '' : '<button type="button" data-a="drive" style="border:0;border-radius:12px;padding:13px;font-weight:800;font-size:15px;background:linear-gradient(155deg,#1a73e8,#0d47a1);color:#fff;margin:0">✅ Connect Google Drive — گوگل ڈرائیو جوڑیں</button>')
       + '<button type="button" data-a="file" style="border:2px solid #0e7a2c;border-radius:12px;padding:12px;font-weight:800;font-size:14px;background:#fff;color:#0e7a2c;margin:0">📁 Save a backup file on this phone — فون میں فائل</button>'
